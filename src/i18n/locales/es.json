@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "welcome": {
+    "greeting": "¡HOLA!",
+    "title_welcome": "Bienvenido a mi",
+    "title_portfolio": "Portafolio",
+    "description": "Ingeniero de Software y Desarrollador de Software creando APIs RESTful, aplicaciones modernas e interfaces intuitivas para ofrecer soluciones limpias, escalables e impactantes y productos digitales.",
+    "created_in": "Creado en 2026.",
+    "scroll_down": "Deslizar abajo",
+    "tooltip": "Desliza hacia abajo para conocer más sobre este Ingeniero de Software Full-Stack."
+  },
+  "record_system": {
+    "title": "SISTEMA DE REGISTRO PERSONAL",
+    "status": "EN ESPERA",
+    "connection": "CONEXIÓN ESTABLECIDA EN 2026",
+    "labels": {
+      "player": "JUGADOR:",
+      "age": "EDAD:",
+      "profession": "PROFESIÓN:",
+      "stack": "STACK:",
+      "specializations": "ESPECIALIZACIONES:",
+      "languages": "LENGUAJES:",
+      "frontend": "FRONTEND:",
+      "backend": "BACKEND:",
+      "database": "BASE DE DATOS Y ORMS:",
+      "tools": "HERRAMIENTAS Y DESPLIEGUE:",
+      "methodologies": "METODOLOGÍAS:",
+      "ide": "IDE:"
+    },
+    "values": {
+      "profession": "Ingeniero de Software",
+      "stack": "Full-Stack",
+      "specializations": "Ingeniería de Software y Diseño UI/UX"
+    }
+  },
+  "about": {
+    "title": "SOBRE MÍ",
+    "description": "Ingeniero de Software enfocado en Full-Stack con React, TypeScript y Node.js. Con experiencia en la creación de APIs RESTful escalables, implementación de validación de datos robusta y gestión de errores en el backend. Hábil en PostgreSQL, ORMs (Prisma), diseño de bases de datos y creación de interfaces front-end responsivas alineadas con las mejores prácticas de UI/UX de Figma. Enfocado en código limpio, rendimiento y aplicaciones web estructuradas."
+  },
+  "contact": {
+    "title": "CONTACTO",
+    "last_portfolio": "Último Portafolio"
+  },
+  "education": {
+    "title": "EDUCACIÓN",
+    "degree": "Tecnólogo en Análisis y Desarrollo de Sistemas",
+    "university": "Universidade Católica de Brasília",
+    "graduation": "Graduación prevista: 06/2028"
+  },
+  "skills": {
+    "ux_ui_title": "HABILIDADES UX/UI",
+    "tech_title": "HABILIDADES TÉCNICAS",
+    "ui_design": "Diseño UI",
+    "ux_design": "Diseño UX",
+    "ux_writing": "Redacción UX",
+    "curriculum": "CURRÍCULUM",
+    "close": "CERRAR"
+  },
+  "projects": {
+    "badge_responsive": "Diseño Responsivo",
+    "badge_functional": "Funcional",
+    "title": "Mis proyectos en 2026",
+    "description": "Desarrollando aplicaciones web Full-stack escalables conectando interfaces React responsivas con servicios backend robustos en Node.js. Enfocado en arquitectura limpia, APIs RESTful seguras, validación de datos y bases de datos para ofrecer experiencias de usuario de alto rendimiento."
+  }
+}

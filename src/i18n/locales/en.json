@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "welcome": {
+    "greeting": "HI THERE!",
+    "title_welcome": "Welcome to my",
+    "title_portfolio": "Portfolio",
+    "description": "Software Engineer & Software Developer building RESTful APIs, modern applications, and intuitive interfaces to deliver clean, scalable, and impactful solutions and digital products.",
+    "created_in": "Created in 2026.",
+    "scroll_down": "Scroll Down",
+    "tooltip": "Scroll down to learn more about this Full-Stack Software Engineer."
+  },
+  "record_system": {
+    "title": "PERSONAL RECORD SYSTEM",
+    "status": "STANDBY",
+    "connection": "CONNECTION ESTABLISHED IN 2026",
+    "labels": {
+      "player": "PLAYER:",
+      "age": "AGE:",
+      "profession": "PROFESSION:",
+      "stack": "STACK:",
+      "specializations": "SPECIALIZATIONS:",
+      "languages": "LANGUAGES:",
+      "frontend": "FRONTEND:",
+      "backend": "BACKEND:",
+      "database": "DATABASE & ORMS:",
+      "tools": "TOOLS & DEPLOYMENT:",
+      "methodologies": "METHODOLOGIES:",
+      "ide": "IDE:"
+    },
+    "values": {
+      "profession": "Software Engineer",
+      "stack": "Full-Stack",
+      "specializations": "Software Engineer and UI/UX Design"
+    }
+  },
+  "about": {
+    "title": "ABOUT ME",
+    "description": "Software Engineer Focused on Full-Stack with React, TypeScript, and Node.js. Experienced in building scalable RESTful APIs, implementing robust data validation, and handling backend error management. Skilled in PostgreSQL, ORMs (Prisma), database design, and creating responsive Front-end interfaces aligned with UI/UX best practices from Figma. Focused on clean code, performance, and structured web applications."
+  },
+  "contact": {
+    "title": "CONTACT",
+    "last_portfolio": "Last Portfolio"
+  },
+  "education": {
+    "title": "EDUCATION",
+    "degree": "Associate Degree in Systems Analysis and Development",
+    "university": "Universidade Católica de Brasília",
+    "graduation": "Expected graduation: 06/2028"
+  },
+  "skills": {
+    "ux_ui_title": "UX/UI SKILLS",
+    "tech_title": "TECH SKILLS",
+    "ui_design": "UI Design",
+    "ux_design": "UX Design",
+    "ux_writing": "UX Writing",
+    "curriculum": "CURRICULUM",
+    "close": "CLOSE"
+  },
+  "projects": {
+    "badge_responsive": "Responsive Design",
+    "badge_functional": "Functional",
+    "title": "My projects in 2026",
+    "description": "Developing scalable Full-stack web applications by connecting responsive React interfaces with robust Node.js backend services. Focused on clean architecture, secure RESTful APIs, data validation, and databases to deliver high-performance user experiences."
+  }
+}

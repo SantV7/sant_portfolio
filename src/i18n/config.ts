@@ -1,6 +1,5 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
-
 import enJson from './locales/en.json';
 import esJson from './locales/es.json';
 import ptBrJson from './locales/pt_br.json';
