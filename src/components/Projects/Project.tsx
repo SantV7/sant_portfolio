@@ -28,6 +28,7 @@ interface ProjectsProps {
 
 const Project = () => {
     const { t } = useTranslation()
+    const [showAllProjects, setShowAllProjects] = useState(false)
     const projectAreaRef = useRef<HTMLDivElement>(null);
     const mainBoxRef = useRef<HTMLDivElement>(null);
     const listRef = useRef<HTMLDivElement>(null);
@@ -198,7 +199,8 @@ const myProjects = useMemo<ProjectsProps[]>(() => [
                     <h3 className={styles.font_orange}>{data}</h3>
                   </div>
                 </header>
-                <h3 ref={titleTxtRef} className={styles.main_title_card}>{t('projects.title')}</h3>
+                <h3 ref={titleTxtRef} className={styles.main_title_card}>
+                    {t('projects.title')}</h3>
                 <div className={styles.context_paragraph}>
                   <p ref={paragraphRef}>{t('projects.description')}
                  </p>
@@ -211,7 +213,7 @@ const myProjects = useMemo<ProjectsProps[]>(() => [
           </div>
         </div>
 
-        <div className={styles.sect_view_projects}>
+        <div className={`${styles.sect_view_projects} ${showAllProjects ? styles.show_all : ''}`}>
             {myProjects.map((itemP) => (
               <Card
                  key={itemP.id}
@@ -223,6 +225,14 @@ const myProjects = useMemo<ProjectsProps[]>(() => [
               />
             ))}
         </div>
+        <button
+          type="button"
+          className={styles.show_more_btn}
+          aria-expanded={showAllProjects}
+          onClick={() => setShowAllProjects(!showAllProjects)}
+        >
+          {showAllProjects ? t('projects.show_less') : t('projects.show_more')}
+        </button>
         <AboutProjects />
     </section>
     </>

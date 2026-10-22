@@ -17,9 +17,9 @@ const Wellcome = ({showMenu, setShowMenu}: MenuProps) => {
     const { t, i18n } = useTranslation()
     const [languageMenuOpen, setLanguageMenuOpen] = useState(false)
     const languages = [
-        { code: 'pt-BR', name: 'Português', flag: '🇧🇷' },
-        { code: 'en', name: 'English', flag: '🇬🇧' },
-        { code: 'es', name: 'Español', flag: '🇪🇸' }
+        { code: 'pt-BR', label: 'BR', name: 'Português' },
+        { code: 'en', label: 'EN', name: 'English' },
+        { code: 'es', label: 'ES', name: 'Español' }
     ]
     const currentLanguage = languages.find(({ code }) => code === i18n.resolvedLanguage) ?? languages[0]
 
@@ -147,13 +147,13 @@ const Wellcome = ({showMenu, setShowMenu}: MenuProps) => {
                         aria-haspopup="menu"
                         onClick={() => setLanguageMenuOpen(!languageMenuOpen)}
                     >
-                        <span aria-hidden="true">{currentLanguage.flag}</span>
+                        <span aria-hidden="true" className={styles.language_code}>{currentLanguage.label}</span>
                         <span>{currentLanguage.name}</span>
                         <span aria-hidden="true" className={styles.language_chevron}>⌄</span>
                     </button>
                     {languageMenuOpen && (
                         <ul className={styles.language_options} role="menu" aria-label={t('language.select')}>
-                            {languages.map(({ code, name, flag }) => (
+                            {languages.map(({ code, label, name }) => (
                                 <li key={code}>
                                     <button
                                         type="button"
@@ -162,7 +162,7 @@ const Wellcome = ({showMenu, setShowMenu}: MenuProps) => {
                                         className={styles.language_option}
                                         onClick={() => changeLanguage(code)}
                                     >
-                                        <span aria-hidden="true">{flag}</span>
+                                        <span aria-hidden="true" className={styles.language_code}>{label}</span>
                                         <span>{name}</span>
                                     </button>
                                 </li>

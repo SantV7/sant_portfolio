@@ -75,10 +75,8 @@
     "ui_design": "UI Design",
     "ux_design": "UX Design",
     "ux_writing": "UX Writing",
-    "curriculum": "CURRICULUM",
     "close": "CLOSE",
-    "more": "MORE",
-    "close_resume": "CLOSE THE RESUME"
+    "more": "MORE"
   },
   "projects": {
     "badge_responsive": "Responsive Design",
@@ -89,6 +87,8 @@
     "read_more": "Read more",
     "close": "Close",
     "view": "View",
+    "show_more": "Show more projects",
+    "show_less": "Show fewer projects",
     "focus": {
       "title": "Project Development Focus",
       "ui_ux": "UI/UX",

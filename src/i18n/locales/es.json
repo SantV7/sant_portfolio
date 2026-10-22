@@ -75,10 +75,8 @@
     "ui_design": "Diseño UI",
     "ux_design": "Diseño UX",
     "ux_writing": "Redacción UX",
-    "curriculum": "CURRÍCULUM",
     "close": "CERRAR",
-    "more": "MÁS",
-    "close_resume": "CERRAR EL CURRÍCULUM"
+    "more": "MÁS"
   },
   "projects": {
     "badge_responsive": "Diseño Responsivo",
@@ -89,6 +87,8 @@
     "read_more": "Leer más",
     "close": "Cerrar",
     "view": "Ver",
+    "show_more": "Mostrar más proyectos",
+    "show_less": "Mostrar menos proyectos",
     "focus": {
       "title": "Enfoque de desarrollo de proyectos",
       "ui_ux": "UI/UX",

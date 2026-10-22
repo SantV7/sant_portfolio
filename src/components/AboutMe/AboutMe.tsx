@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { 
-  CircleX, Download, MailOpen, ListTree, Workflow, Info, GlobeOff,  HardDriveDownload, CircleEllipsis, X, Mail 
+  MailOpen, ListTree, Info, GlobeOff, CircleEllipsis, X, Mail
 } from 'lucide-react'
 import { HiLocationMarker } from "react-icons/hi"
 import { FaInstagram, FaLinkedin, FaGithub, FaHtml5, FaCss3Alt, FaJs, FaReact, FaSass, FaFigma, FaGitAlt, FaNodeJs } from "react-icons/fa"
@@ -14,7 +14,6 @@ import oldPc from '../../assets/img/pcimg.png'
 import newPc from '../../../src/assets/video/new_pc.mp4'
 import aboutBackgroundVideo from '../../assets/video/b_video_bg.mp4'
 import photo_anime from '../../assets/img/photo_anime.png'
-import curriculumDownload from '../../assets/curriculum/curriculo_vinicius_santos_o_dev.pdf'
 import styles from './AboutMe.module.css'
 import { useTranslation } from 'react-i18next'
 
@@ -26,10 +25,7 @@ const AboutMe = () => {
   const sectionRef = useRef<HTMLElement>(null)
   const videoRef = useRef<HTMLVideoElement | null>(null)
 
-  const [curriculumActive, setCurriculumActive] = useState<boolean>(false)
   const [showMore, setShowMore] = useState<boolean>(false)
-  const [downloadIcon, setDownloadIcon] = useState<boolean>(false)
-  const [curriculumSetter, setCurriculumSetter] = useState<string>('gray')
   const [emailIcon, setEmailIcon] = useState<boolean>(false)
   const [moreCurriculum, setMoreCurriculum] = useState<boolean>(false)
 
@@ -459,12 +455,6 @@ const AboutMe = () => {
 
               <footer className={styles.info_card_footer}>
                 <div className={styles.footer_btns}>
-                  <button onClick={() => setCurriculumActive(true)} onMouseEnter={() => setCurriculumSetter('white')}
-                   className={styles.hud_btn_sm}>
-                    <Workflow color={curriculumSetter} size={29}/>
-                    {t('skills.curriculum')}
-                  </button>
-
                   <button onClick={() => {
                     setMoreCurriculum(!moreCurriculum)
                     setShowMore(!moreCurriculum)
@@ -473,22 +463,6 @@ const AboutMe = () => {
                     {moreCurriculum ? t('skills.close') : t('skills.more')}
                   </button>
                 </div>
-
-                {curriculumActive && (
-                  <div className={styles.sidebar_curriculum}>
-                    <a href={curriculumDownload} download="curriculo_vinicius_santos_o_dev.pdf" onMouseEnter={() => setDownloadIcon(true)}
-                     onMouseLeave={() => setDownloadIcon(false)} className={styles.hud_btn_sm}>
-                       {downloadIcon ? <HardDriveDownload /> : <Download/>}
-                      Download 
-                    </a>
-                
-                    <br />
-                    <button onClick={() => setCurriculumActive(false)} className={styles.hud_btn_sm}>
-                      <CircleX size={30}/>
-                      {t('skills.close_resume')}
-                    </button>
-                  </div>
-                )}
               </footer>
             </section>
           </div>

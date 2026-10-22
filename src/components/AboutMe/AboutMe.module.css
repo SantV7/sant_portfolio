@@ -190,14 +190,6 @@
     background-color: #23272e;
 }
 
-.sidebar_curriculum {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 10px;
-    border-top: 1px dashed #3a5b63;
-}
-
 .video_container {
     position: relative;
     display: flex;
