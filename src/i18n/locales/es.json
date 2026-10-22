@@ -12,7 +12,7 @@
     "greeting": "¡HOLA!",
     "title_welcome": "Bienvenido a mi",
     "title_portfolio": "Portafolio",
-    "description": "<0>Ingeniero de Software</0> <1>&amp;</1> <2>Desarrollador de Software</2> creando APIs RESTful, aplicaciones <3>modernas</3> e interfaces intuitivas para ofrecer soluciones limpias, escalables e <4>impactantes</4> y productos digitales.",
+    "description": "<0>Ingeniero de Software</0> <1>&</1> <2>Desarrollador de Software</2> creando APIs RESTful, aplicaciones <3>modernas</3> e interfaces intuitivas para ofrecer soluciones limpias, escalables e <4>impactantes</4> y productos digitales.",
     "created_in": "Creado en 2026.",
     "scroll_down": "Deslizar abajo",
     "tooltip": "Desliza hacia abajo para conocer más sobre este Ingeniero de Software Full-Stack."

@@ -12,7 +12,7 @@
     "greeting": "HI THERE!",
     "title_welcome": "Welcome to my",
     "title_portfolio": "Portfolio",
-    "description": "<0>Software Engineer</0> <1>&amp;</1> <2>Software Developer</2> building RESTful APIs, <3>modern</3> applications, and intuitive interfaces to deliver clean, scalable, and <4>impactful</4> solutions and digital products.",
+    "description": "<0>Software Engineer</0> <1>&</1> <2>Software Developer</2> building RESTful APIs, <3>modern</3> applications, and intuitive interfaces to deliver clean, scalable, and <4>impactful</4> solutions and digital products.",
     "created_in": "Created in 2026.",
     "scroll_down": "Scroll Down",
     "tooltip": "Scroll down to learn more about this Full-Stack Software Engineer."
