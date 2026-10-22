@@ -3,10 +3,12 @@ import githubMobile from '../../assets/img/png/github_mobile.png'
 import { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { useTranslation } from 'react-i18next'
 
 gsap.registerPlugin(ScrollTrigger);
 
 const Github = () => {
+    const { t } = useTranslation()
     const titleGithub = useRef<HTMLHeadingElement | null>(null)
     const sectGithub = useRef<HTMLElement | null>(null)
     const h3Github = useRef<HTMLHeadingElement | null>(null)
@@ -154,14 +156,14 @@ const Github = () => {
             <section ref={sectGithub} className={styles.github_sec}>
                 <header className={styles.h_github}>
                     <div>
-                        <h2 ref={titleGithub}>My GitHub data</h2>
+                        <h2 ref={titleGithub}>{t('github.title')}</h2>
                     </div>
 
                     <div className={styles.flex_github}>
                         <div className={styles.content_txt}>
                             <h3 ref={h3Github}>GitHub</h3>
                             <p ref={pGithub}>
-                                Here is information from my <span className={styles.s_one}>GitHub</span>, such as streaks, <span className={styles.s_two}>activity frequency</span>, and <span className={styles.s_one}>commits</span>.
+                                {t('github.description')}
                             </p>
                         </div>
 
@@ -174,7 +176,7 @@ const Github = () => {
                 <main ref={mainInfoRef} className={styles.main_info_github}>
                     <header>
                         <h2 ref={profileH2Github} className={styles.font_tech}> 
-                            My Profile: <a className={styles.github_link} href="https://github.com/santv7">SantV7</a>
+                            {t('github.profile')} <a className={styles.github_link} href="https://github.com/santv7">SantV7</a>
                         </h2>
                     </header>
 
@@ -183,14 +185,14 @@ const Github = () => {
                             <img 
                                 ref={calendarImgGithub}
                                 src="https://ghchart.rshah.org/0f4c81/santv7" 
-                                alt="GitHub contributions calendar" 
+                                alt={t('github.contributions_alt')}
                                 className={styles.calendar_img}
                             />
                             
                             <img 
                                 ref={streakImgGithub}
                                 src="https://github-readme-streak-stats.herokuapp.com/?user=santv7&theme=dark" 
-                                alt="GitHub Streak" 
+                                alt={t('github.streak_alt')}
                                 className={styles.streak_img}
                             />
                         </div>

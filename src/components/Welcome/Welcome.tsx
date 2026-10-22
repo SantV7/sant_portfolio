@@ -2,6 +2,7 @@ import gsap from 'gsap';
 import styles from './welcome.module.css'
 import { Menu, Headset, House, SquaresExclude, BrainCircuit, ChartNoAxesGantt } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 import { splitText, animate, stagger } from 'animejs';
 
@@ -13,6 +14,20 @@ interface MenuProps {
 const Wellcome = ({showMenu, setShowMenu}: MenuProps) => {
 
     const handleMenu = () => setShowMenu(!showMenu)
+    const { t, i18n } = useTranslation()
+    const [languageMenuOpen, setLanguageMenuOpen] = useState(false)
+    const languages = [
+        { code: 'pt-BR', name: 'Português', flag: '🇧🇷' },
+        { code: 'en', name: 'English', flag: '🇬🇧' },
+        { code: 'es', name: 'Español', flag: '🇪🇸' }
+    ]
+    const currentLanguage = languages.find(({ code }) => code === i18n.resolvedLanguage) ?? languages[0]
+
+    const changeLanguage = (language: string) => {
+        void i18n.changeLanguage(language)
+        setLanguageMenuOpen(false)
+        setShowMenu(false)
+    }
 
     const [homeIcon, setHomeIcon] = useState<string>('transparent')
     const [skillsIcon, setSkillsIcon] = useState<string>('transparent')
@@ -98,7 +113,7 @@ const Wellcome = ({showMenu, setShowMenu}: MenuProps) => {
                        onMouseMove={showHomeIcon}
                        onMouseOut={hiddenHomeIcon}
                        href="#intro-video">
-                       <span className="nav-split-text">Home</span>
+                       <span className="nav-split-text">{t('nav.home')}</span>
                        <House className={styles.icons_navbar_hover} color={homeIcon} size={25} />
                     </a>
                 </li>
@@ -108,7 +123,7 @@ const Wellcome = ({showMenu, setShowMenu}: MenuProps) => {
                        onMouseMove={showSkillsIcon}
                        onMouseOut={hiddenSkillsIcon} 
                        href="#about_me_sec">
-                       <span className="nav-split-text">About</span>
+                       <span className="nav-split-text">{t('nav.about')}</span>
                        <BrainCircuit className={styles.icons_navbar_hover} color={skillsIcon} />
                     </a>
                 </li>
@@ -118,20 +133,55 @@ const Wellcome = ({showMenu, setShowMenu}: MenuProps) => {
                        onMouseMove={showProjectIcon}
                        onMouseOut={hiddenProjectIcon}
                        href="#project_area">
-                       <span className="nav-split-text">Projects</span>
+                       <span className="nav-split-text">{t('nav.projects')}</span>
                        <SquaresExclude className={styles.icons_navbar_hover} color={projectIcon} />
                     </a>
                 </li>
 
-                <a ref={btnContactRef} 
-                   onMouseEnter={showContactIcon}
-                   onMouseMove={showContactIcon}
-                   onMouseOut={hiddenContactIcon} 
-                   href='#contact_sect_href'
-                   className={styles.contact_btn}>
-                   <span className="nav-split-text">Contact</span>
-                   <Headset className={styles.icons_navbar_hover} color={contactIcon} />
-                </a>
+                <li className={styles.language_item}>
+                    <button
+                        type="button"
+                        className={styles.language_btn}
+                        aria-label={t('language.select')}
+                        aria-expanded={languageMenuOpen}
+                        aria-haspopup="menu"
+                        onClick={() => setLanguageMenuOpen(!languageMenuOpen)}
+                    >
+                        <span aria-hidden="true">{currentLanguage.flag}</span>
+                        <span>{currentLanguage.name}</span>
+                        <span aria-hidden="true" className={styles.language_chevron}>⌄</span>
+                    </button>
+                    {languageMenuOpen && (
+                        <ul className={styles.language_options} role="menu" aria-label={t('language.select')}>
+                            {languages.map(({ code, name, flag }) => (
+                                <li key={code}>
+                                    <button
+                                        type="button"
+                                        role="menuitemradio"
+                                        aria-checked={i18n.resolvedLanguage === code}
+                                        className={styles.language_option}
+                                        onClick={() => changeLanguage(code)}
+                                    >
+                                        <span aria-hidden="true">{flag}</span>
+                                        <span>{name}</span>
+                                    </button>
+                                </li>
+                            ))}
+                        </ul>
+                    )}
+                </li>
+
+                <li className={styles.contact_item}>
+                    <a ref={btnContactRef}
+                       onMouseEnter={showContactIcon}
+                       onMouseMove={showContactIcon}
+                       onMouseOut={hiddenContactIcon}
+                       href='#contact_sect_href'
+                       className={styles.contact_btn}>
+                       <span className="nav-split-text">{t('nav.contact')}</span>
+                       <Headset className={styles.icons_navbar_hover} color={contactIcon} />
+                    </a>
+                </li>
             </ul>
          </nav>
     </header>

@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import styles from './AboutProjects.module.css';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useTranslation } from 'react-i18next';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -20,21 +21,22 @@ interface ProjectFocus {
 }
 
 const AboutProjects = () => {
+  const { t } = useTranslation()
   const focus: ProjectFocus = {
-    uiAndUx: 'UI/UX',
-    design: 'Design Student',
-    structure: 'Clean Code and Semantics',
-    development: 'Front-End Development',
-    responsiveness: 'Responsive Design',
+    uiAndUx: t('projects.focus.ui_ux'),
+    design: t('projects.focus.design_student'),
+    structure: t('projects.focus.clean_code'),
+    development: t('projects.focus.frontend'),
+    responsiveness: t('projects.focus.responsive'),
     contentG4: [
-      'Fluid animations',
-      'Performance',
-      'Mobile-First Workflow'
+      t('projects.focus.fluid_animations'),
+      t('projects.focus.performance'),
+      t('projects.focus.mobile_first')
     ],
     tips: [
-      { treatment: 'Data processing' },
-      { validation: 'Validation' },
-      { practices: 'Best practices' }
+      { treatment: t('projects.focus.data_processing') },
+      { validation: t('projects.focus.validation') },
+      { practices: t('projects.focus.best_practices') }
     ]
   };
 
@@ -156,7 +158,7 @@ const AboutProjects = () => {
     <>
       <section ref={secStart} className={styles.more_info_project}>
         <div>
-          <h1 className={styles.title_focus} ref={titleFocus}>Project Development Focus</h1>
+          <h1 className={styles.title_focus} ref={titleFocus}>{t('projects.focus.title')}</h1>
         </div>
 
         <section className={styles.about_projects}>

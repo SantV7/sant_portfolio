@@ -8,6 +8,7 @@ import {
   SiReact, SiTypescript, SiTailwindcss, SiHtml5, SiJavascript, SiCss, SiPostgresql, SiGit, SiGithub, SiFigma, SiVercel, SiSass, SiNodedotjs, SiExpress
 } from 'react-icons/si';
 import { DiSqllite } from 'react-icons/di';
+import { useTranslation } from 'react-i18next';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -23,6 +24,7 @@ interface GitHubProps {
 }
 
 const Contact = () => {
+  const { t } = useTranslation()
   const [gitData, setGitData] = useState<GitHubProps | null>(null)
   const containerRef = useRef<HTMLDivElement>(null)
   const share_portfolio = useRef< HTMLParagraphElement | null>(null)
@@ -111,9 +113,9 @@ const Contact = () => {
     <>
     <section id='contact_sect_href' className={styles.contact_sect}>
         <header className={styles.header_contact}>
-                <span className={`${styles.link_orange} ${styles.link_span_d}`}>Links</span>
-                <h1>Find Me On <br /> Professional Networks</h1>
-                <span className={`${styles.link_orange} ${styles.link_span_m}`}>Links</span>
+                <span className={`${styles.link_orange} ${styles.link_span_d}`}>{t('contact.links')}</span>
+                <h1>{t('contact.find_me')}</h1>
+                <span className={`${styles.link_orange} ${styles.link_span_m}`}>{t('contact.links')}</span>
                 <div className={styles.links_wrapper}>
                     <div className={styles.two_links}>
                         <a 
@@ -151,7 +153,7 @@ const Contact = () => {
                     target='_blank' 
                     rel="noreferrer"
                     href="https://linkedin.com/in/viniciussant07">
-                      <header className={styles.h_click}> LinkedIn<div className={styles.show_links}>Click</div></header>
+                      <header className={styles.h_click}> LinkedIn<div className={styles.show_links}>{t('contact.click')}</div></header>
                       <div className={styles.show_links}>  https://linkedin.com/in/viniciussant07</div> 
                 </a>
      
@@ -161,7 +163,7 @@ const Contact = () => {
                     href="https://github.com/santv7"
                     target='_blank'
                     rel="noreferrer">
-                      <header className={styles.h_click}>Github <div className={styles.show_links}>Click</div></header>
+                      <header className={styles.h_click}>Github <div className={styles.show_links}>{t('contact.click')}</div></header>
                       <div className={styles.show_links}>  https://github.com/santv7</div>
                  </a>
 
@@ -171,7 +173,7 @@ const Contact = () => {
                     href="mailto:3izuna@gmail.com"
                     target='_blank'
                     rel="noreferrer">
-                      <header className={styles.h_click}> Email<div className={styles.show_links}>Click</div></header>
+                      <header className={styles.h_click}> E-mail<div className={styles.show_links}>{t('contact.click')}</div></header>
                  </a>
 
                  <a 
@@ -180,7 +182,7 @@ const Contact = () => {
                     href="https://www.youtube.com/@vy.S17"
                     target='_blank'
                     rel="noreferrer">
-                      <header className={styles.h_click}> Youtube <div className={styles.show_links}>Click</div></header>
+                      <header className={styles.h_click}> YouTube <div className={styles.show_links}>{t('contact.click')}</div></header>
                       <div className={styles.show_links}>  https://www.youtube.com/@vy.S17</div>
                  </a>                   
 
@@ -190,12 +192,12 @@ const Contact = () => {
                     href="https://www.instagram.com/__sant_v"
                     target='_blank'
                     rel="noreferrer">
-                      <header className={styles.h_click}> Instagram <div className={styles.show_links}>Click</div></header>
+                      <header className={styles.h_click}> Instagram <div className={styles.show_links}>{t('contact.click')}</div></header>
                       <div className={styles.show_links}>  https://www.instagram.com/__sant_v</div>
                  </a>  
               <div className={styles.share_this_portfolio}>
                 <p>
-                   Share this portfolio via this link.
+                   {t('contact.share_portfolio')}
                 </p>
                 <p ref={share_portfolio}>
                    https://sant-portfolio.vercel.app/
@@ -208,16 +210,16 @@ const Contact = () => {
                     <header className={styles.h_github_data}>
                       <img className={styles.img_logo_g} src={gitData.avatar_url} alt="Logo Github"  />
                       <div>
-                        <MapPin color='black' size={20} /> Brasília - DF, Brazil
+                        <MapPin color='black' size={20} /> {t('contact.location')}
                       </div>
                     </header>
                     
                     <main className={styles.main_github_data}>
-                      <p><strong>{gitData.public_repos}</strong> Repositórios</p>
-                      <p><strong>{gitData.followers}</strong> Followers</p>
-                      <p><strong>{gitData.following}</strong> Following</p>
+                      <p><strong>{gitData.public_repos}</strong> {t('contact.repositories')}</p>
+                      <p><strong>{gitData.followers}</strong> {t('contact.followers')}</p>
+                      <p><strong>{gitData.following}</strong> {t('contact.following')}</p>
                       <br />
-                      <p>Full Name: {gitData.name}</p>
+                      <p>{t('contact.full_name')}: {gitData.name}</p>
 
                       <div className={styles.icons_tech}>
                         <div className={styles.tech_icons}>
@@ -241,19 +243,19 @@ const Contact = () => {
                     </main>
 
                     <footer className={`${styles.footer_g} ${styles.footer_g_border}`}>
-                      <p>Since {gitData.created_at.substring(0, 10)}</p>
+                      <p>{t('contact.since')} {gitData.created_at.substring(0, 10)}</p>
                     </footer>
                   </div>
                    ) : (
                   <div className={styles.card_data}>
                     <header className={styles.h_github_data}>
                       <div>
-                        <MapPin color='black' size={18} /> Santa Maria - DF
+                        <MapPin color='black' size={18} /> {t('contact.fallback_location')}
                       </div>
                     </header>
-                    <p><strong>33</strong> Repositories</p>
-                    <p><strong>7</strong> Followers</p>
-                    <p><strong>5</strong> Following</p>
+                    <p><strong>33</strong> {t('contact.repositories')}</p>
+                    <p><strong>7</strong> {t('contact.followers')}</p>
+                    <p><strong>5</strong> {t('contact.following')}</p>
                   </div>
                 )}
             </div>

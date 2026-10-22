@@ -110,6 +110,10 @@
     list-style: none;
 }
 
+.ul_list > li {
+    position: relative;
+}
+
 .main_navbar a {
     display: flex;
     letter-spacing: 1px;
@@ -125,6 +129,60 @@
     text-align: center;
     border-bottom: 2px solid rgb(152, 152, 233);
     border-radius: 9px;
+}
+
+.language_btn,
+.language_option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 42px;
+    padding: 7px 13px;
+    border: 1px solid rgba(152, 152, 233, 0.45);
+    border-radius: 12px;
+    color: white;
+    background: rgba(22, 18, 34, 0.88);
+    font: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.language_btn:hover,
+.language_option:hover,
+.language_option[aria-selected="true"] {
+    background-color: rgba(94, 129, 236, 0.55);
+}
+
+.language_chevron {
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.language_options {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 50%;
+    z-index: 110;
+    min-width: 170px;
+    padding: 7px;
+    list-style: none;
+    transform: translateX(-50%);
+    border: 1px solid rgba(152, 152, 233, 0.45);
+    border-radius: 14px;
+    background: rgba(22, 18, 34, 0.96);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.language_options li + li {
+    margin-top: 4px;
+}
+
+.language_option {
+    width: 100%;
+    justify-content: flex-start;
+    border-color: transparent;
+    background: transparent;
 }
 
 .main_header .contact_btn {
@@ -171,6 +229,10 @@
   
     .main_header .contact_btn { min-width: 20%; }
     .main_header .contact_btn:hover { background-color: rgb(255, 200, 0); }   
+    .language_btn {
+        min-width: 145px;
+        background: rgba(22, 18, 34, 0.65);
+    }
     .scroll_wellcome { font-size: 3.5rem; }
     .scroller_indicator { top: 23.3%; }
 }

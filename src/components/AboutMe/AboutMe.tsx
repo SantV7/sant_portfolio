@@ -16,10 +16,12 @@ import aboutBackgroundVideo from '../../assets/video/b_video_bg.mp4'
 import photo_anime from '../../assets/img/photo_anime.png'
 import curriculumDownload from '../../assets/curriculum/curriculo_vinicius_santos_o_dev.pdf'
 import styles from './AboutMe.module.css'
+import { useTranslation } from 'react-i18next'
 
 gsap.registerPlugin(ScrollTrigger)
 
 const AboutMe = () => {
+  const { t } = useTranslation()
   const WhoRef = useRef<HTMLHeadingElement>(null)
   const sectionRef = useRef<HTMLElement>(null)
   const videoRef = useRef<HTMLVideoElement | null>(null)
@@ -312,7 +314,7 @@ const AboutMe = () => {
       </video>
       <div className={styles.background_overlay} aria-hidden="true" />
       <div className={styles.apresentation}>
-        <h1 ref={WhoRef} className={styles.gsap_wia}> <br />Hello, World!</h1>
+        <h1 ref={WhoRef} className={styles.gsap_wia}> <br />{t('about.hello_world')}</h1>
         <img ref={pczin} className={styles.old_pc} src={oldPc} alt="Old PC" />
       </div>
 
@@ -320,12 +322,12 @@ const AboutMe = () => {
         <div ref={container_scroll} className={styles.about_me_card}>
           <header className={styles.card_header}>
             <div className={styles.header_text}>
-              <h2 ref={recordRef}>PERSONAL RECORD SYSTEM</h2>
+              <h2 ref={recordRef}>{t('record_system.title')}</h2>
               <span ref={numId} className={styles.serial}>■ 5195028</span>
             </div>
             <div ref={standyRef} className={styles.header_status}>
-              <p>STANDBY</p>
-              <p>CONNECTION ESTABLISHED IN 2026</p>
+              <p>{t('record_system.status')}</p>
+              <p>{t('record_system.connection')}</p>
             </div>
           </header>
 
@@ -333,7 +335,7 @@ const AboutMe = () => {
             <aside className={styles.sidebar}>
               <div className={styles.side_buttons}>
                 <button ref={btn_archieve_one} className={styles.hud_btn}>ID: 2007</button>
-                <button ref={btn_archieve_two} className={styles.hud_btn}>ARCHIVE</button>
+                <button ref={btn_archieve_two} className={styles.hud_btn}>{t('record_system.archive')}</button>
               </div>
               <div ref={imgRef} className={styles.photo_frame}>
                 <img src={photo_anime} alt="photo anime" />
@@ -342,16 +344,16 @@ const AboutMe = () => {
               {moreCurriculum && (
                 <div className={styles.more_all_data}>
                   <section ref={linksContainerRef} className={styles.contact_more}>
-                    <h3 className={styles.more_data_title}><Info size={19} color='orange'/> CONTACT</h3>
+                    <h3 className={styles.more_data_title}><Info size={19} color='orange'/> {t('contact.title')}</h3>
                     <p className={styles.links_reference}>
-                      <HiLocationMarker color="#dabeff" size={25}/> Brasília, Brazil
+                      <HiLocationMarker color="#dabeff" size={25}/> {t('contact.location')}
                     </p>
                     <a 
                       className={styles.links_reference}  
                       onMouseEnter={() => setEmailIcon(true)}
                       onMouseLeave={() => setEmailIcon(false)}
                       href="mailto:3izuna@gmail.com"> 
-                      {emailIcon ? <MailOpen color="#b2c9ff" size={23}/> : <Mail color="#b2c9ff" size={23}/>} Email
+                      {emailIcon ? <MailOpen color="#b2c9ff" size={23}/> : <Mail color="#b2c9ff" size={23}/>} E-mail
                     </a>
                     <a className={styles.links_reference} href="https://github.com/SantV7" target='_blank' rel="noreferrer">
                       <FaGithub color="#b2c9ff" size={23}/> GitHub
@@ -366,31 +368,31 @@ const AboutMe = () => {
                     </a>
                     <a id={styles.m_last} className={styles.links_reference} href="https://portfolio-santv7.vercel.app/"
                      target='_blank' rel="noreferrer">
-                      <GlobeOff color="#b2c9ff" size={23} /> Last Portfolio
+                      <GlobeOff color="#b2c9ff" size={23} /> {t('contact.last_portfolio')}
                     </a>
                   </section>
 
                   <section ref={contactRef} className={styles.contact_more}>
-                    <h3 className={styles.more_data_title}><Info size={19} color='orange'/> Education</h3>
-                    <h4 className={styles.format_txt}>Associate Degree in Systems Analysis and Development</h4>
+                    <h3 className={styles.more_data_title}><Info size={19} color='orange'/> {t('education.title')}</h3>
+                    <h4 className={styles.format_txt}>{t('education.degree')}</h4>
                     <p ref={p1_g} className={styles.format_txt}>Universidade Católica de Brasília</p>
-                    <p ref={p2_g} id={styles.expected} className={styles.format_txt}>Expected graduation: 06/2028</p>
+                    <p ref={p2_g} id={styles.expected} className={styles.format_txt}>{t('education.graduation')}</p>
                   </section>
 
                   <section className={styles.contact_more}>
-                    <h3 className={styles.more_data_title}><Info size={19} color='orange'/> UX/UI Skills</h3>
+                    <h3 className={styles.more_data_title}><Info size={19} color='orange'/> {t('skills.ux_ui_title')}</h3>
                     <div className={styles.design_area_icons}>
                       <div>
                         <p className={styles.format_txt}><FaFigma size={31} color="#F24E1E" /> Figma</p>
                       </div>
                       <div>
-                        <p className={styles.format_txt}><MdOutlineDesignServices size={33} color="#a3c9d1" /> UI Design</p>
+                        <p className={styles.format_txt}><MdOutlineDesignServices size={33} color="#a3c9d1" /> {t('skills.ui_design')}</p>
                       </div>
                       <div>
-                        <p className={styles.format_txt}><MdOutlineDevices size={30} color="#a3c9d1" /> UX Design</p>
+                        <p className={styles.format_txt}><MdOutlineDevices size={30} color="#a3c9d1" /> {t('skills.ux_design')}</p>
                       </div>
                       <div>
-                        <p className={styles.format_txt}><MdOutlineEditNote size={30} color="#a3c9d1" /> UX Writing</p>
+                        <p className={styles.format_txt}><MdOutlineEditNote size={30} color="#a3c9d1" /> {t('skills.ux_writing')}</p>
                       </div>
                     </div>
                   </section>
@@ -400,21 +402,21 @@ const AboutMe = () => {
             
             <section className={styles.personal_data}>
               <div className={styles.data_grid}>
-                <p><span>Player:</span> Vinícius dos Santos Oliveira</p>
-                <p><span>Age:</span> 19y</p>
-                <p><span>Profession:</span> Software Engineer</p>
-                <p><span>Stack:</span> Full-Stack</p>
+                <p><span>{t('record_system.labels.player')}</span> Vinícius dos Santos Oliveira</p>
+                <p><span>{t('record_system.labels.age')}</span> 19</p>
+                <p><span>{t('record_system.labels.profession')}</span> {t('record_system.values.profession')}</p>
+                <p><span>{t('record_system.labels.stack')}</span> {t('record_system.values.stack')}</p>
 
                 {showMore && (
                   <>
-                    <p><span>Specializations:</span>Software Engineer and UI/UX Design</p>
-                    <p><span>Languages:</span>TypeScript, Python, SQL</p>
-                    <p><span>Frontend:</span>React, HTML5, CSS3, SCSS, Tailwind CSS</p>
-                    <p><span>Backend:</span>Node.JS (Express + TypeScript / JavaScript), APIs Restful</p>  
-                    <p><span>Database & ORMs:</span>SQL & PostgreSQL | Prisma & Sequelize</p>  
-                    <p><span>Tools & Deployment:</span>Git, GitHub, Vercel, Postman, Figma</p>
-                    <p><span>Methodologies:</span>Scrum, Kanban</p>
-                    <p><span>IDE:</span>VS Code 🕹️</p>   
+                    <p><span>{t('record_system.labels.specializations')}</span> {t('record_system.values.specializations')}</p>
+                    <p><span>{t('record_system.labels.languages')}</span> TypeScript, Python, SQL</p>
+                    <p><span>{t('record_system.labels.frontend')}</span> React, HTML5, CSS3, SCSS, Tailwind CSS</p>
+                    <p><span>{t('record_system.labels.backend')}</span> Node.JS (Express + TypeScript / JavaScript), RESTful APIs</p>
+                    <p><span>{t('record_system.labels.database')}</span> SQL & PostgreSQL | Prisma & Sequelize</p>
+                    <p><span>{t('record_system.labels.tools')}</span> Git, GitHub, Vercel, Postman, Figma</p>
+                    <p><span>{t('record_system.labels.methodologies')}</span> Scrum, Kanban</p>
+                    <p><span>{t('record_system.labels.ide')}</span> VS Code 🕹️</p>
                   </>
                 )}
 
@@ -422,15 +424,15 @@ const AboutMe = () => {
                   <div id={styles.about_me_area} className={styles.box_info}>
                     <div ref={aboutRef} className={styles.about_me_title}>
                       <header>
-                        <h3 id={styles.about_title} className={styles.more_data_title}> <ListTree /> ABOUT ME</h3>
+                        <h3 id={styles.about_title} className={styles.more_data_title}> <ListTree /> {t('about.title')}</h3>
                       </header>
                       <p className={styles.p_readme}>
-                        Software Engineer focused on Full-Stack with React, TypeScript, and Node.js. Experienced in building scalable RESTful APIs, implementing robust data validation, and handling backend error management. Skilled in PostgreSQL, ORMs (Prisma), database design, and creating responsive front-end interfaces aligned with UI/UX best practices from Figma. Focused on clean code, performance, and structured web applications.
+                        {t('about.description')}
                       </p>
                     </div>
 
                     <div className={styles.format_icons_about_me}>
-                      <h3 id={styles.tech_design_title} className={styles.more_data_title}> {'>_'} TECH SKILLS</h3>
+                      <h3 id={styles.tech_design_title} className={styles.more_data_title}> {'>_'} {t('skills.tech_title')}</h3>
                       <div className={styles.all_icons}>
                         <div className={styles.format_icons_skills}><SiTypescript size={28} color="#3178C6" /> TypeScript</div>
                         <div className={styles.format_icons_skills}><FaReact size={30} color="#61DAFB" /> React</div>
@@ -460,7 +462,7 @@ const AboutMe = () => {
                   <button onClick={() => setCurriculumActive(true)} onMouseEnter={() => setCurriculumSetter('white')}
                    className={styles.hud_btn_sm}>
                     <Workflow color={curriculumSetter} size={29}/>
-                    CURRICULUM 
+                    {t('skills.curriculum')}
                   </button>
 
                   <button onClick={() => {
@@ -468,7 +470,7 @@ const AboutMe = () => {
                     setShowMore(!moreCurriculum)
                   }} className={styles.hud_btn_sm}>
                     {moreCurriculum ? <X size={32}/> : <CircleEllipsis size={30} />}
-                    {moreCurriculum ? 'CLOSE' : 'MORE'} 
+                    {moreCurriculum ? t('skills.close') : t('skills.more')}
                   </button>
                 </div>
 
@@ -483,7 +485,7 @@ const AboutMe = () => {
                     <br />
                     <button onClick={() => setCurriculumActive(false)} className={styles.hud_btn_sm}>
                       <CircleX size={30}/>
-                      CLOSE THE RESUME 
+                      {t('skills.close_resume')}
                     </button>
                   </div>
                 )}
@@ -492,7 +494,7 @@ const AboutMe = () => {
           </div>
 
           <div className={styles.video_container}>
-            <img className={styles.nt_img} src={notebookImg} alt="Notebook " />
+            <img className={styles.nt_img} src={notebookImg} alt={t('about.notebook_alt')} />
             <video ref={videoRef} className={styles.video_pc} preload='auto' muted loop playsInline>
               <source src={newPc} type='video/mp4' />
             </video>

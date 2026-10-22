@@ -6,6 +6,7 @@ import styles from './Card.module.css';
 
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useTranslation } from 'react-i18next';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -18,6 +19,7 @@ interface CardPros {
 }
 
 const Card = ({ id, imgP, nameP, descP, urlP }: CardPros) => {
+  const { t } = useTranslation()
   const [isOpen, setIsOpen] = useState(false);
   
   const cardRef = useRef<HTMLDivElement>(null);
@@ -107,10 +109,10 @@ const Card = ({ id, imgP, nameP, descP, urlP }: CardPros) => {
             className={styles.btn_toggle} 
             onClick={() => setIsOpen(!isOpen)}
           >
-            {isOpen ? 'Close' : 'Read more'} <Ellipsis color='white' style={{marginBottom: '-6px'}}/>
+            {isOpen ? t('projects.close') : t('projects.read_more')} <Ellipsis color='white' style={{marginBottom: '-6px'}}/>
           </button>
           <a className={styles.btn_project} target="_blank" rel="noreferrer" href={urlP}>
-            View <Share2 color='white' style={{marginBottom: '-6px'}} />
+            {t('projects.view')} <Share2 color='white' style={{marginBottom: '-6px'}} />
           </a>
         </div>
       </div>

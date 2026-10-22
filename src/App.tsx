@@ -13,10 +13,13 @@ import Github from './components/github/Github';
 import { FormationData } from './components/Formation/FormationData';
 import Contact from './components/Contact/Contact';
 import { animate, scrambleText } from 'animejs';
+import { useTranslation } from 'react-i18next';
+import { Trans } from 'react-i18next';
 
 gsap.registerPlugin(ScrollTrigger);
 
 function App() {
+  const { t } = useTranslation()
   const [isPageNotFound, setIsPageNotFound] = useState<boolean>(false)
   const [showMenu, setShowMenu] = useState<boolean>(false)
   const [isHovered, setIsHovered] = useState<boolean>(false);
@@ -133,25 +136,34 @@ animate('.scramble-target', {
             </video>
             
             <div id='welcome_msg'>
-              <div className='intro_tag' id='hi_there'>👾 HI THERE!</div>
-              <h1 id='welcome_msg_gsap'>Welcome to my <span id='port_shadow' className="portfolio">Portfolio</span></h1>
+              <div className='intro_tag' id='hi_there'>👾 {t('welcome.greeting')}</div>
+              <h1 id='welcome_msg_gsap'>{t('welcome.title_welcome')} <span id='port_shadow' className="portfolio">{t('welcome.title_portfolio')}</span></h1>
 
               <p className='welcome_apresentation' id='max_msg_ap'> 
-                <span className="portfolio scramble-target">Software Engineer</span> <span style={{color: "orange"}}>&</span> <span className="portfolio scramble-target">Software Developer</span> building RESTful APIs, <span id='opp' className="scramble-target">modern</span> applications, and intuitive interfaces to deliver clean, scalable, and <span id='opp'>impactful</span> solutions and digital products.
+                <Trans
+                  i18nKey="welcome.description"
+                  components={[
+                    <span className="portfolio scramble-target" />,
+                    <span style={{color: "orange"}} />,
+                    <span className="portfolio scramble-target" />,
+                    <span id="opp" className="scramble-target" />,
+                    <span id="opp" />
+                  ]}
+                />
               </p>
           
-              <p className='welcome_apresentation' id='created_date'>Created in <span className="portfolio">2026</span>.</p>
+              <p className='welcome_apresentation' id='created_date'>{t('welcome.created_in')}</p>
             </div>
 
             <div className={styles.scroller_indicator}>
               <div className={`${styles['tooltip-message']} ${isHovered ? styles.visible : ''}`}>  
-                Scroll down to learn more about this Full-Stack Software Engineer.
+                {t('welcome.tooltip')}
               </div>
 
               <h1 id='scroll_wellcome_gsap' className={styles.scroll_wellcome} 
                 onMouseEnter={() => toolTipActive()} 
                 onMouseLeave={() => toolTipAllowed()}>
-                Scroll Down
+                {t('welcome.scroll_down')}
               </h1>
             </div>
           </section>

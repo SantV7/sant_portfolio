@@ -13,6 +13,7 @@ import pizzaProject from '../../assets/img/projects/pizzaria.png'
 import goalImg from '../../assets/img/projects/goal_img.png'
 import financialImg from '../../assets/img/projects/financial_api.jpg'
 import profileImg from '../../assets/img/projects/profile_api.jpg'
+import { useTranslation } from 'react-i18next'
 
 
 gsap.registerPlugin(ScrollTrigger);
@@ -26,6 +27,7 @@ interface ProjectsProps {
 }
 
 const Project = () => {
+    const { t } = useTranslation()
     const projectAreaRef = useRef<HTMLDivElement>(null);
     const mainBoxRef = useRef<HTMLDivElement>(null);
     const listRef = useRef<HTMLDivElement>(null);
@@ -37,60 +39,60 @@ const myProjects = useMemo<ProjectsProps[]>(() => [
 {
         id: 1,
         imgProject: uploadImg, 
-        nameProject: 'Upload Manager (Full-Stack)',
-        descProject: 'Full-stack document and archive management application built with React, TypeScript, Node.js, and PostgreSQL. Features secure file uploads, comment integration, and RESTful API communication.',
+        nameProject: t('projects.items.upload_manager.name'),
+        descProject: t('projects.items.upload_manager.description'),
         urlProject: 'https://upload-maneger.vercel.app/'        
     },
     {
         id: 2,
         imgProject: financialImg, 
-        nameProject: 'Financial API (Backend)',
-        descProject: 'RESTful API built with TypeScript, Node.js, Express, and PostgreSQL using Prisma ORM. Implements Clean Architecture, JWT authentication, RBAC, bcrypt hashing, and atomic transaction handling.',
+        nameProject: t('projects.items.financial_api.name'),
+        descProject: t('projects.items.financial_api.description'),
         urlProject: 'https://github.com/SantV7/financial-api'     
     },
     {
         id: 3, 
         imgProject: pizzaProject,
-        nameProject: 'Landing Page - Pizzaria (Frontend)',
-        descProject: 'High-performance interactive landing page built with React and GSAP animations. Focuses on smooth micro-interactions, media optimization, and intuitive UI/UX for seamless menu navigation.',
+        nameProject: t('projects.items.pizzeria.name'),
+        descProject: t('projects.items.pizzeria.description'),
         urlProject: 'https://pizzaria-zeta-six.vercel.app/'
     },
     {
         id: 4, 
         imgProject: fintechBank,
-        nameProject: 'Fintech Bank MO (Frontend)',
-        descProject: 'Financial SPA built with React and TypeScript for tracking invoices and financial statements. Features strict type safety, state management, dynamic calculation logic, and responsive UI design.',
+        nameProject: t('projects.items.fintech.name'),
+        descProject: t('projects.items.fintech.description'),
         urlProject: 'https://invoice-manager-mobile-vy.vercel.app/'
     },
     {
         id: 5, 
         imgProject: dashboardProject,
-        nameProject: 'data analysis dashboard (Frontend)',
-        descProject: 'Real-time financial and weather dashboard integrating multiple REST APIs. Features asynchronous data fetching, currency conversion tools, local time zone monitoring, and robust error handling.',
+        nameProject: t('projects.items.dashboard.name'),
+        descProject: t('projects.items.dashboard.description'),
         urlProject: 'https://dashboard-coins.vercel.app/'
     },
     {
         id: 6, 
         imgProject: gameReveal,
-        nameProject: 'Game Reveal (Frontend)',
-        descProject: 'Interactive word-guessing web game designed to demonstrate React state logic, complex conditional rendering, dynamic user input handling, and clean component architecture.',
+        nameProject: t('projects.items.game.name'),
+        descProject: t('projects.items.game.description'),
         urlProject: 'https://game-reveal.vercel.app/'
     },
     {
         id: 7,
         imgProject: goalImg,
-        nameProject: 'YourGoals (Frontend)',
-        descProject: 'Task and habit management tool with complete CRUD functionality, built using React and TypeScript. Features browser localStorage persistence and custom theme toggling.',
+        nameProject: t('projects.items.goals.name'),
+        descProject: t('projects.items.goals.description'),
         urlProject: 'https://sant-goal-manager.vercel.app/'        
     },
     {
         id: 8,
         imgProject: profileImg, 
-        nameProject: 'Profile API (Backend)',
-        descProject: 'Node.js and TypeScript backend service managing users, profiles, and post publications. Integrates PostgreSQL with Prisma ORM, featuring JWT authentication and role-based access control.',
+        nameProject: t('projects.items.profile_api.name'),
+        descProject: t('projects.items.profile_api.description'),
         urlProject: 'https://github.com/SantV7/instagram-api'        
     }
-], []);
+], [t]);
 
     const [data, SetData] = useState<string>('') ;
 
@@ -188,17 +190,17 @@ const myProjects = useMemo<ProjectsProps[]>(() => [
               <div className={styles.box_info}>
                 <header>
                   <div ref={listRef}>
-                    <h3>Responsive</h3>
-                    <h3>Design</h3>
-                    <h3>Functional</h3>
+                    <h3>{t('projects.badge_responsive')}</h3>
+                    <h3>{t('projects.design')}</h3>
+                    <h3>{t('projects.badge_functional')}</h3>
                   </div>
                   <div>
                     <h3 className={styles.font_orange}>{data}</h3>
                   </div>
                 </header>
-                <h3 ref={titleTxtRef} className={styles.main_title_card}>My projects in <span className={styles.font_orange}>2026</span></h3>
+                <h3 ref={titleTxtRef} className={styles.main_title_card}>{t('projects.title')}</h3>
                 <div className={styles.context_paragraph}>
-                  <p ref={paragraphRef}>Developing scalable full-stack web applications by connecting responsive React interfaces with robust Node.js backend services. Focused on clean architecture, secure RESTful APIs, data validation, and databases to deliver high-performance user experiences.
+                  <p ref={paragraphRef}>{t('projects.description')}
                  </p>
                 </div>
               </div>

@@ -1,8 +1,10 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import styles from './Formation.module.css'
+import { useTranslation } from 'react-i18next'
 
 export const FormationData = () => {
+  const { t } = useTranslation()
   const componentRef = useRef<HTMLElement>(null)
 
   useEffect(() => {
@@ -33,18 +35,14 @@ export const FormationData = () => {
   return (
     <section ref={componentRef} className={styles.sect_formation}>
       <header className={styles.title_formation}>
-        <h1>My Formation</h1>
+        <h1>{t('formation.title')}</h1>
       </header>
 
       <main className={styles.area_txt}>
         <article className={styles.about_my_course}>
-          <h2>Systems Analysis and Development</h2>
-          <h3>About my course</h3>
-          <p>It is a higher education degree focused on training practical and agile professionals for the technology market.
-             The core purpose of the program is to teach how to design, develop, analyze, test, and implement information systems
-              and applications for various industries. Unlike more theoretical majors, ADS is highly tailored to actual corporate
-               needs, covering everything from programming logic and databases to software engineering and information security, 
-               allowing for a fast-paced entry into the tech workforce.</p>
+          <h2>{t('formation.degree')}</h2>
+          <h3>{t('formation.about_course')}</h3>
+          <p>{t('formation.description')}</p>
         </article>
       </main>
     </section>

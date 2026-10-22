@@ -10,13 +10,20 @@ i18n
     resources: {
       en: { translation: enJson },
       es: { translation: esJson },
-      pt: { translation: ptBrJson } 
+      'pt-BR': { translation: ptBrJson }
     },
-    lng: 'pt', 
-    fallbackLng: 'pt',
+    lng: 'pt-BR',
+    fallbackLng: 'pt-BR',
+    supportedLngs: ['pt-BR', 'en', 'es'],
     interpolation: {
       escapeValue: false
     }
   });
+
+i18n.on('languageChanged', (language) => {
+  document.documentElement.lang = language;
+});
+
+document.documentElement.lang = i18n.language;
 
 export default i18n;

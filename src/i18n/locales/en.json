@@ -5,11 +5,14 @@
     "projects": "Projects",
     "contact": "Contact"
   },
+  "language": {
+    "select": "Select language"
+  },
   "welcome": {
     "greeting": "HI THERE!",
     "title_welcome": "Welcome to my",
     "title_portfolio": "Portfolio",
-    "description": "Software Engineer & Software Developer building RESTful APIs, modern applications, and intuitive interfaces to deliver clean, scalable, and impactful solutions and digital products.",
+    "description": "<0>Software Engineer</0> <1>&amp;</1> <2>Software Developer</2> building RESTful APIs, <3>modern</3> applications, and intuitive interfaces to deliver clean, scalable, and <4>impactful</4> solutions and digital products.",
     "created_in": "Created in 2026.",
     "scroll_down": "Scroll Down",
     "tooltip": "Scroll down to learn more about this Full-Stack Software Engineer."
@@ -18,6 +21,7 @@
     "title": "PERSONAL RECORD SYSTEM",
     "status": "STANDBY",
     "connection": "CONNECTION ESTABLISHED IN 2026",
+    "archive": "ARCHIVE",
     "labels": {
       "player": "PLAYER:",
       "age": "AGE:",
@@ -40,11 +44,24 @@
   },
   "about": {
     "title": "ABOUT ME",
+    "hello_world": "Hello, World!",
+    "notebook_alt": "Notebook",
     "description": "Software Engineer Focused on Full-Stack with React, TypeScript, and Node.js. Experienced in building scalable RESTful APIs, implementing robust data validation, and handling backend error management. Skilled in PostgreSQL, ORMs (Prisma), database design, and creating responsive Front-end interfaces aligned with UI/UX best practices from Figma. Focused on clean code, performance, and structured web applications."
   },
   "contact": {
     "title": "CONTACT",
-    "last_portfolio": "Last Portfolio"
+    "last_portfolio": "Last Portfolio",
+    "links": "Links",
+    "location": "Brasília - DF, Brazil",
+    "fallback_location": "Santa Maria - DF",
+    "find_me": "Find Me On Professional Networks",
+    "click": "Click",
+    "share_portfolio": "Share this portfolio via this link.",
+    "followers": "Followers",
+    "following": "Following",
+    "repositories": "Repositories",
+    "full_name": "Full Name",
+    "since": "Since"
   },
   "education": {
     "title": "EDUCATION",
@@ -59,12 +76,79 @@
     "ux_design": "UX Design",
     "ux_writing": "UX Writing",
     "curriculum": "CURRICULUM",
-    "close": "CLOSE"
+    "close": "CLOSE",
+    "more": "MORE",
+    "close_resume": "CLOSE THE RESUME"
   },
   "projects": {
     "badge_responsive": "Responsive Design",
     "badge_functional": "Functional",
     "title": "My projects in 2026",
-    "description": "Developing scalable Full-stack web applications by connecting responsive React interfaces with robust Node.js backend services. Focused on clean architecture, secure RESTful APIs, data validation, and databases to deliver high-performance user experiences."
+    "description": "Developing scalable Full-stack web applications by connecting responsive React interfaces with robust Node.js backend services. Focused on clean architecture, secure RESTful APIs, data validation, and databases to deliver high-performance user experiences.",
+    "design": "Design",
+    "read_more": "Read more",
+    "close": "Close",
+    "view": "View",
+    "focus": {
+      "title": "Project Development Focus",
+      "ui_ux": "UI/UX",
+      "design_student": "Design Student",
+      "clean_code": "Clean Code and Semantics",
+      "frontend": "Front-End Development",
+      "responsive": "Responsive Design",
+      "fluid_animations": "Fluid animations",
+      "performance": "Performance",
+      "mobile_first": "Mobile-First Workflow",
+      "data_processing": "Data processing",
+      "validation": "Validation",
+      "best_practices": "Best practices"
+    },
+    "items": {
+      "upload_manager": {
+        "name": "Upload Manager (Full-Stack)",
+        "description": "Full-stack document and archive management application built with React, TypeScript, Node.js, and PostgreSQL. Features secure file uploads, comment integration, and RESTful API communication."
+      },
+      "financial_api": {
+        "name": "Financial API (Backend)",
+        "description": "RESTful API built with TypeScript, Node.js, Express, and PostgreSQL using Prisma ORM. Implements Clean Architecture, JWT authentication, RBAC, bcrypt hashing, and atomic transaction handling."
+      },
+      "pizzeria": {
+        "name": "Landing Page - Pizzeria (Frontend)",
+        "description": "High-performance interactive landing page built with React and GSAP animations. Focuses on smooth micro-interactions, media optimization, and intuitive UI/UX for seamless menu navigation."
+      },
+      "fintech": {
+        "name": "Fintech Bank MO (Frontend)",
+        "description": "Financial SPA built with React and TypeScript for tracking invoices and financial statements. Features strict type safety, state management, dynamic calculation logic, and responsive UI design."
+      },
+      "dashboard": {
+        "name": "Data analysis dashboard (Frontend)",
+        "description": "Real-time financial and weather dashboard integrating multiple REST APIs. Features asynchronous data fetching, currency conversion tools, local time zone monitoring, and robust error handling."
+      },
+      "game": {
+        "name": "Game Reveal (Frontend)",
+        "description": "Interactive word-guessing web game designed to demonstrate React state logic, complex conditional rendering, dynamic user input handling, and clean component architecture."
+      },
+      "goals": {
+        "name": "YourGoals (Frontend)",
+        "description": "Task and habit management tool with complete CRUD functionality, built using React and TypeScript. Features browser localStorage persistence and custom theme toggling."
+      },
+      "profile_api": {
+        "name": "Profile API (Backend)",
+        "description": "Node.js and TypeScript backend service managing users, profiles, and post publications. Integrates PostgreSQL with Prisma ORM, featuring JWT authentication and role-based access control."
+      }
+    }
+  },
+  "formation": {
+    "title": "My Formation",
+    "degree": "Systems Analysis and Development",
+    "about_course": "About my course",
+    "description": "It is a higher education degree focused on training practical and agile professionals for the technology market. The core purpose of the program is to teach how to design, develop, analyze, test, and implement information systems and applications for various industries. Unlike more theoretical majors, ADS is highly tailored to actual corporate needs, covering everything from programming logic and databases to software engineering and information security, allowing for a fast-paced entry into the tech workforce."
+  },
+  "github": {
+    "title": "My GitHub data",
+    "description": "Here is information from my GitHub, such as streaks, activity frequency, and commits.",
+    "profile": "My Profile:",
+    "contributions_alt": "GitHub contributions calendar",
+    "streak_alt": "GitHub contribution streak"
   }
 }

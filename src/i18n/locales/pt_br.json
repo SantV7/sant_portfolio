@@ -5,11 +5,14 @@
     "projects": "Projetos",
     "contact": "Contato"
   },
+  "language": {
+    "select": "Selecionar idioma"
+  },
   "welcome": {
     "greeting": "OLÁ!",
     "title_welcome": "Bem-vindo ao meu",
     "title_portfolio": "Portfólio",
-    "description": "Engenheiro de Software & Desenvolvedor de Software construindo APIs RESTful, aplicações modernas e interfaces intuitivas para entregar soluções limpas, escaláveis e impactantes e produtos digitais.",
+    "description": "<0>Engenheiro de Software</0> <1>&amp;</1> <2>Desenvolvedor de Software</2> construindo APIs RESTful, aplicações <3>modernas</3> e interfaces intuitivas para entregar soluções limpas, escaláveis e <4>impactantes</4> e produtos digitais.",
     "created_in": "Criado em 2026.",
     "scroll_down": "Rolar para baixo",
     "tooltip": "Role para baixo para saber mais sobre este Engenheiro de Software Full-Stack."
@@ -18,6 +21,7 @@
     "title": "SISTEMA DE REGISTRO PESSOAL",
     "status": "EM ESPERA",
     "connection": "CONEXÃO ESTABELECIDA EM 2026",
+    "archive": "ARQUIVO",
     "labels": {
       "player": "JOGADOR:",
       "age": "IDADE:",
@@ -40,11 +44,24 @@
   },
   "about": {
     "title": "SOBRE MIM",
+    "hello_world": "Olá, mundo!",
+    "notebook_alt": "Notebook",
     "description": "Engenheiro de Software focado em Full-Stack com React, TypeScript e Node.js. Experiente na criação de APIs RESTful escaláveis, implementação de validação de dados robusta e tratamento de erros no backend. Habilidoso em PostgreSQL, ORMs (Prisma), design de banco de dados e na criação de interfaces front-end responsivas alinhadas com as melhores práticas de UI/UX do Figma. Focado em código limpo, performance e aplicações web estruturadas."
   },
   "contact": {
     "title": "CONTATO",
-    "last_portfolio": "Último Portfólio"
+    "last_portfolio": "Último Portfólio",
+    "links": "Links",
+    "location": "Brasília - DF, Brasil",
+    "fallback_location": "Santa Maria - DF",
+    "find_me": "Encontre-me nas redes profissionais",
+    "click": "Clique",
+    "share_portfolio": "Compartilhe este portfólio por este link.",
+    "followers": "Seguidores",
+    "following": "Seguindo",
+    "repositories": "Repositórios",
+    "full_name": "Nome completo",
+    "since": "Desde"
   },
   "education": {
     "title": "EDUCAÇÃO",
@@ -59,12 +76,79 @@
     "ux_design": "Design UX",
     "ux_writing": "Redação UX (UX Writing)",
     "curriculum": "CURRÍCULO",
-    "close": "FECHAR"
+    "close": "FECHAR",
+    "more": "MAIS",
+    "close_resume": "FECHAR O CURRÍCULO"
   },
   "projects": {
     "badge_responsive": "Design Responsivo",
     "badge_functional": "Funcional",
     "title": "Meus projetos em 2026",
-    "description": "Desenvolvendo aplicações web Full-stack escaláveis, conectando interfaces React responsivas a serviços backend robustos em Node.js. Focado em arquitetura limpa, APIs RESTful seguras, validação de dados e bancos de dados para entregar experiências de usuário de alta performance."
+    "description": "Desenvolvendo aplicações web Full-stack escaláveis, conectando interfaces React responsivas a serviços backend robustos em Node.js. Focado em arquitetura limpa, APIs RESTful seguras, validação de dados e bancos de dados para entregar experiências de usuário de alta performance.",
+    "design": "Design",
+    "read_more": "Ler mais",
+    "close": "Fechar",
+    "view": "Ver",
+    "focus": {
+      "title": "Foco no desenvolvimento de projetos",
+      "ui_ux": "UI/UX",
+      "design_student": "Estudante de Design",
+      "clean_code": "Código limpo e semântica",
+      "frontend": "Desenvolvimento Front-End",
+      "responsive": "Design Responsivo",
+      "fluid_animations": "Animações fluidas",
+      "performance": "Performance",
+      "mobile_first": "Fluxo de trabalho Mobile-First",
+      "data_processing": "Processamento de dados",
+      "validation": "Validação",
+      "best_practices": "Boas práticas"
+    },
+    "items": {
+      "upload_manager": {
+        "name": "Upload Manager (Full-Stack)",
+        "description": "Aplicação Full-Stack para gerenciamento de documentos e arquivos, construída com React, TypeScript, Node.js e PostgreSQL. Inclui uploads seguros, integração de comentários e comunicação via API RESTful."
+      },
+      "financial_api": {
+        "name": "Financial API (Backend)",
+        "description": "API RESTful construída com TypeScript, Node.js, Express e PostgreSQL usando Prisma ORM. Implementa Clean Architecture, autenticação JWT, RBAC, hash com bcrypt e transações atômicas."
+      },
+      "pizzeria": {
+        "name": "Landing Page - Pizzaria (Frontend)",
+        "description": "Landing page interativa de alta performance construída com React e animações GSAP. Foca em microinterações fluidas, otimização de mídia e UI/UX intuitiva para navegação pelo cardápio."
+      },
+      "fintech": {
+        "name": "Fintech Bank MO (Frontend)",
+        "description": "SPA financeira construída com React e TypeScript para acompanhar faturas e demonstrativos financeiros. Conta com tipagem rigorosa, gerenciamento de estado, cálculos dinâmicos e interface responsiva."
+      },
+      "dashboard": {
+        "name": "Dashboard de análise de dados (Frontend)",
+        "description": "Dashboard financeiro e meteorológico em tempo real que integra várias APIs REST. Inclui buscas assíncronas, conversão de moedas, monitoramento de fuso horário local e tratamento robusto de erros."
+      },
+      "game": {
+        "name": "Game Reveal (Frontend)",
+        "description": "Jogo web interativo de adivinhação de palavras que demonstra lógica de estado do React, renderização condicional, entrada dinâmica do usuário e arquitetura limpa de componentes."
+      },
+      "goals": {
+        "name": "YourGoals (Frontend)",
+        "description": "Ferramenta de gerenciamento de tarefas e hábitos com funcionalidade CRUD completa, desenvolvida com React e TypeScript. Inclui persistência via localStorage e alternância de tema personalizada."
+      },
+      "profile_api": {
+        "name": "Profile API (Backend)",
+        "description": "Serviço backend com Node.js e TypeScript para gerenciar usuários, perfis e publicações. Integra PostgreSQL com Prisma ORM e inclui autenticação JWT e controle de acesso baseado em funções."
+      }
+    }
+  },
+  "formation": {
+    "title": "Minha Formação",
+    "degree": "Análise e Desenvolvimento de Sistemas",
+    "about_course": "Sobre o meu curso",
+    "description": "É um curso superior focado em formar profissionais práticos e ágeis para o mercado de tecnologia. O objetivo principal é ensinar a projetar, desenvolver, analisar, testar e implementar sistemas de informação e aplicações para diversos setores. Diferente de cursos mais teóricos, ADS é voltado às necessidades reais das empresas e abrange desde lógica de programação e bancos de dados até engenharia de software e segurança da informação, possibilitando uma entrada mais rápida no mercado de tecnologia."
+  },
+  "github": {
+    "title": "Meus dados do GitHub",
+    "description": "Aqui estão informações do meu GitHub, como sequências de atividade, frequência de contribuições e commits.",
+    "profile": "Meu perfil:",
+    "contributions_alt": "Calendário de contribuições do GitHub",
+    "streak_alt": "Sequência de contribuições do GitHub"
   }
 }
