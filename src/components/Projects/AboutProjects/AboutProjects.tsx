@@ -64,8 +64,7 @@ const AboutProjects = () => {
         scrollTrigger: {
           trigger: secStart.current,
           start: 'top 66%',
-          end: 'center 30%',
-          scrub: true
+          toggleActions: 'play none none none'
         }
       });
 
@@ -84,8 +83,7 @@ const AboutProjects = () => {
         scrollTrigger: {
           trigger: secStart.current,
           start: 'top 66%',
-          end: 'center 30%',
-          scrub: true
+          toggleActions: 'play none none none'
         }
       });
 
@@ -106,8 +104,7 @@ const AboutProjects = () => {
         scrollTrigger: {
           trigger: secStart.current,
           start: 'top 66%',
-          end: 'center 30%',
-          scrub: true
+          toggleActions: 'play none none none'
         }
       });
 
@@ -128,8 +125,7 @@ const AboutProjects = () => {
         scrollTrigger: {
           trigger: secStart.current,
           start: 'top 66%',
-          end: 'center 30%',
-          scrub: true
+          toggleActions: 'play none none none'
         }
       });
 
@@ -145,8 +141,7 @@ const AboutProjects = () => {
         scrollTrigger: {
           trigger: secStart.current,
           start: 'top 86%',
-          end: 'center 30%',
-          scrub: true
+          toggleActions: 'play none none none'
         }
       });
     }, secStart);

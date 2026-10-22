@@ -36,8 +36,7 @@ const Github = () => {
                 scrollTrigger: {
                     trigger: sectGithub.current,
                     start: 'top 70%',
-                    end: 'center 40%',
-                    scrub: true
+                    toggleActions: 'play none none none'
                 }
             })
 
@@ -52,8 +51,7 @@ const Github = () => {
                 scrollTrigger: {
                     trigger: sectGithub.current,
                     start: 'top 60%',
-                    end: 'center 10%',
-                    scrub: true
+                    toggleActions: 'play none none none'
                 }
             })
 
@@ -70,8 +68,7 @@ const Github = () => {
                 scrollTrigger: {
                     trigger: mainInfoRef.current,
                     start: 'top 70%',
-                    end: 'center 20%',
-                    scrub: true
+                    toggleActions: 'play none none none'
                 }            
             })
 
@@ -88,8 +85,7 @@ const Github = () => {
                 scrollTrigger: {
                     trigger: sectGithub.current,
                     start: 'top 60%',
-                    end: 'center 10%',
-                    scrub: true
+                    toggleActions: 'play none none none'
                 }
             })
 
@@ -106,8 +102,7 @@ const Github = () => {
                 scrollTrigger: {
                     trigger: sectGithub.current,
                     start: 'top 60%',
-                    end: 'center 10%',
-                    scrub: true
+                    toggleActions: 'play none none none'
                 }
             })        
 
@@ -124,8 +119,7 @@ const Github = () => {
                 scrollTrigger: {
                     trigger: sectGithub.current,
                     start: 'center 50%',
-                    end: 'bottom 60%',
-                    scrub: true
+                    toggleActions: 'play none none none'
                 }
             })        
 
@@ -142,8 +136,7 @@ const Github = () => {
                 scrollTrigger: {
                     trigger: sectGithub.current,
                     start: 'center 43%',
-                    end: 'bottom 67%',
-                    scrub: true
+                    toggleActions: 'play none none none'
                 }
             })
         }, sectGithub);
