@@ -12,7 +12,7 @@
     "greeting": "OLÁ!",
     "title_welcome": "Bem-vindo ao meu",
     "title_portfolio": "Portfólio",
-    "description": "<0>Engenheiro de Software</0> <1>&</1> <2>Desenvolvedor de Software</2> construindo APIs RESTful, aplicações <3>modernas</3> e interfaces intuitivas para entregar soluções limpas, escaláveis e <4>impactantes</4> e produtos digitais.",
+    "description": "<0>Engenheiro de Software</0> que desenvolve APIs RESTful e aplicações <1>modernas</1> com interfaces intuitivas, com foco em software limpo, escalável e em produtos digitais relevantes.",
     "created_in": "Criado em 2026.",
     "scroll_down": "Rolar para baixo",
     "tooltip": "Role para baixo para saber mais sobre este Engenheiro de Software Full-Stack."
@@ -46,7 +46,7 @@
     "title": "SOBRE MIM",
     "hello_world": "Olá, mundo!",
     "notebook_alt": "Notebook",
-    "description": "Engenheiro de Software focado em Full-Stack com React, TypeScript e Node.js. Experiente na criação de APIs RESTful escaláveis, implementação de validação de dados robusta e tratamento de erros no backend. Habilidoso em PostgreSQL, ORMs (Prisma), design de banco de dados e na criação de interfaces front-end responsivas alinhadas com as melhores práticas de UI/UX do Figma. Focado em código limpo, performance e aplicações web estruturadas."
+    "description": "Engenheiro de Software com foco em desenvolvimento full-stack usando React, TypeScript e Node.js. Experiência na criação de APIs RESTful escaláveis, validação robusta de dados e tratamento de erros no backend. Conhecimento em PostgreSQL, Prisma ORM, modelagem de bancos de dados e interfaces front-end responsivas alinhadas a boas práticas de UI/UX. Foco em código limpo, desempenho e aplicações web bem estruturadas."
   },
   "contact": {
     "title": "CONTATO",
@@ -81,16 +81,26 @@
   "projects": {
     "badge_responsive": "Design Responsivo",
     "badge_functional": "Funcional",
-    "title": "Meus projetos em 2026",
-    "description": "Desenvolvendo aplicações web Full-stack escaláveis, conectando interfaces React responsivas a serviços backend robustos em Node.js. Focado em arquitetura limpa, APIs RESTful seguras, validação de dados e bancos de dados para entregar experiências de usuário de alta performance.",
+    "title": "Projetos selecionados",
+    "description": "Uma seleção de projetos que demonstra experiência em interfaces responsivas, APIs, processamento de dados e desenvolvimento full-stack.",
     "design": "Design",
     "read_more": "Ler mais",
     "close": "Fechar",
-    "view": "Ver",
+    "featured": "Projeto em destaque",
+    "github": "GitHub",
+    "live_demo": "Demonstração",
+    "case_study": {
+      "project_overview": "Visão geral do projeto",
+      "technical_challenges": "Desafios técnicos",
+      "architecture": "Arquitetura e implementação",
+      "key_features": "Principais funcionalidades",
+      "technologies": "Tecnologias",
+      "results": "Resultados e desempenho"
+    },
     "show_more": "Exibir mais projetos",
     "show_less": "Exibir menos projetos",
     "focus": {
-      "title": "Foco no desenvolvimento de projetos",
+      "title": "Foco em engenharia",
       "ui_ux": "UI/UX",
       "design_student": "Estudante de Design",
       "clean_code": "Código limpo e semântica",
@@ -104,37 +114,71 @@
       "best_practices": "Boas práticas"
     },
     "items": {
-      "upload_manager": {
-        "name": "Upload Manager (Full-Stack)",
-        "description": "Aplicação Full-Stack para gerenciamento de documentos e arquivos, construída com React, TypeScript, Node.js e PostgreSQL. Inclui uploads seguros, integração de comentários e comunicação via API RESTful."
+      "spacecom": {
+        "name": "Spacecom",
+        "description": "CLI em TypeScript que processa registros de localização por fluxo, identifica três tipos de encontros por proximidade e gera resultados JSON sem pares duplicados.",
+        "case_study": {
+          "overview": "Ferramenta de linha de comando que identifica encontros válidos entre pessoas monitoradas a partir de registros de localização separados por ponto e vírgula e associados a timestamps.",
+          "challenges": "Aplicar o limite estrito de menos de 20 metros, classificar corretamente encontros por facção e medida protetiva e evitar pares duplicados ao processar timestamps ordenados.",
+          "architecture": "O Node.js lê o arquivo progressivamente; um parser valida cada registro; uma grade espacial 3D reduz os pares candidatos antes da confirmação da distância pela fórmula de Haversine.",
+          "features": "Leitura progressiva, validação de coordenadas e timestamps, classificação de encontros genéricos, por facção ou protetivos e geração de JSON.",
+          "results": "O repositório documenta 27 testes nativos do Node.js e 118 encontros nos sete arquivos de saída. Os resultados dos datasets 1 e 2 correspondem aos gabaritos oficiais disponíveis; não há benchmark de tempo publicado."
+        }
+      },
+      "kurio": {
+        "name": "KURIO",
+        "description": "Demonstração de marketplace de NFTs com filtros persistentes, contas de colecionadores, favoritos, carrinho e checkout. As integrações REST e Socket.IO são simuladas no navegador; não há conexão com blockchain ou carteiras reais.",
+        "case_study": {
+          "overview": "Protótipo responsivo de marketplace de NFTs com descoberta de itens, contas de colecionadores, favoritos, carrinho, checkout e recibos de pedidos.",
+          "challenges": "Sincronizar o estado do catálogo com a URL e o histórico, tratar eventos em tempo real repetidos ou desatualizados, conciliar mudanças de preço e estoque e recuperar falhas ou timeouts no checkout.",
+          "architecture": "Aplicação React e TypeScript com TanStack Router e Query e Axios. O MSW simula serviços HTTP e Socket.IO no navegador; Tailwind CSS e shadcn/ui compõem a interface.",
+          "features": "Busca e filtros combinados, detalhes dos itens, gerenciamento de conta e carteiras, carrinho para visitantes e usuários autenticados, cupons, checkout simulado, recibos e cenários de atualização de preço e estoque.",
+          "results": "O README do projeto registra 81 testes Playwright aprovados, 9 ignorados por viewport e nenhuma falha em 4,2 minutos. As medianas de Performance no Lighthouse foram 99/96 no desktop e 75/73 no mobile (início/detalhe); o desempenho mobile ficou abaixo da meta documentada de 90."
+        }
       },
       "financial_api": {
-        "name": "Financial API (Backend)",
-        "description": "API RESTful construída com TypeScript, Node.js, Express e PostgreSQL usando Prisma ORM. Implementa Clean Architecture, autenticação JWT, RBAC, hash com bcrypt e transações atômicas."
+        "name": "Financial API",
+        "description": "API REST em TypeScript para autenticação de usuários e transações financeiras, com PostgreSQL, Prisma e controles de acesso em camadas com JWT e funções.",
+        "case_study": {
+          "overview": "Serviço backend para gerenciamento de contas, autenticação e operações protegidas de transações financeiras.",
+          "challenges": "Aplicar regras de acesso às rotas privadas e separar validação de entrada, autenticação, autorização e respostas HTTP.",
+          "architecture": "API Express e TypeScript com responsabilidades separadas entre controllers, rotas e middlewares; persistência em PostgreSQL com Prisma e utilitários isolados para JWT e bcrypt.",
+          "features": "Cadastro e login, operações protegidas de perfil, criação e consulta de transações e histórico consolidado.",
+          "results": "O repositório documenta nove rotas REST. Não há métricas publicadas de desempenho ou quantidade de testes."
+        }
       },
-      "pizzeria": {
-        "name": "Landing Page - Pizzaria (Frontend)",
-        "description": "Landing page interativa de alta performance construída com React e animações GSAP. Foca em microinterações fluidas, otimização de mídia e UI/UX intuitiva para navegação pelo cardápio."
-      },
-      "fintech": {
-        "name": "Fintech Bank MO (Frontend)",
-        "description": "SPA financeira construída com React e TypeScript para acompanhar faturas e demonstrativos financeiros. Conta com tipagem rigorosa, gerenciamento de estado, cálculos dinâmicos e interface responsiva."
+      "upload_manager": {
+        "name": "Upload Manager",
+        "description": "Área de documentos full-stack para envio e organização de arquivos, com controle de acesso e comentários em tempo real, conectando uma interface React a uma API com PostgreSQL.",
+        "case_study": {
+          "overview": "Aplicação de gerenciamento de documentos para enviar arquivos, consultar uma biblioteca, baixar documentos e discutir cada registro.",
+          "challenges": "Coordenar o envio de arquivos e a persistência de metadados entre interface e API, com validação de requisições e proteção de acesso aos documentos.",
+          "architecture": "Frontend React e TypeScript integrado a uma API Node.js/Express; PostgreSQL e Prisma persistem documentos e comentários, e o Multer processa os uploads.",
+          "features": "Envio de documentos, listagem da biblioteca, download e gerenciamento de arquivos e comentários por documento.",
+          "results": "A aplicação publicada está disponível para avaliação. A descrição do repositório documenta validações, middlewares e comentários em tempo real; não há benchmark de desempenho publicado."
+        }
       },
       "dashboard": {
-        "name": "Dashboard de análise de dados (Frontend)",
-        "description": "Dashboard financeiro e meteorológico em tempo real que integra várias APIs REST. Inclui buscas assíncronas, conversão de moedas, monitoramento de fuso horário local e tratamento robusto de erros."
+        "name": "Painel de Análise de Dados",
+        "description": "Dashboard em React que reúne condições meteorológicas e cotações de moedas, incluindo umidade do ar e histórico de câmbio obtidos por APIs externas.",
+        "case_study": {
+          "overview": "Painel de dados para consultar condições meteorológicas em capitais selecionadas e acompanhar cotações de moedas em relação ao dólar.",
+          "challenges": "Apresentar dados de serviços externos distintos em um painel consistente e comunicar com clareza condições climáticas e histórico de câmbio.",
+          "architecture": "Aplicação React com Vite que consome APIs de clima e câmbio e organiza os dados em painéis com animações GSAP.",
+          "features": "Informações meteorológicas, incluindo umidade, conversão de moedas e dados históricos de câmbio, apresentados em painéis animados.",
+          "results": "O dashboard e o repositório estão disponíveis publicamente. Não há métricas publicadas de testes ou desempenho."
+        }
       },
-      "game": {
-        "name": "Game Reveal (Frontend)",
-        "description": "Jogo web interativo de adivinhação de palavras que demonstra lógica de estado do React, renderização condicional, entrada dinâmica do usuário e arquitetura limpa de componentes."
-      },
-      "goals": {
-        "name": "YourGoals (Frontend)",
-        "description": "Ferramenta de gerenciamento de tarefas e hábitos com funcionalidade CRUD completa, desenvolvida com React e TypeScript. Inclui persistência via localStorage e alternância de tema personalizada."
-      },
-      "profile_api": {
-        "name": "Profile API (Backend)",
-        "description": "Serviço backend com Node.js e TypeScript para gerenciar usuários, perfis e publicações. Integra PostgreSQL com Prisma ORM e inclui autenticação JWT e controle de acesso baseado em funções."
+      "pizzeria": {
+        "name": "Landing Page da Pizzaria",
+        "description": "Landing page responsiva para uma pizzaria, com navegação por âncoras adaptada a dispositivos móveis, promoções e opções de personalização de pizzas.",
+        "case_study": {
+          "overview": "Landing page voltada a clientes, que apresenta a proposta da pizzaria, promoções e opções do cardápio.",
+          "challenges": "Manter a navegação e a exploração do cardápio claras em telas desktop e mobile, respeitando a preferência por movimento reduzido.",
+          "architecture": "Site de página única com React 19 e Vite, estilizado com CSS e React Icons; as seções são conectadas por navegação com âncoras.",
+          "features": "Conteúdo promocional, sabores tradicionais e especiais, opções de borda, navegação responsiva e animações de entrada compatíveis com preferência por movimento reduzido.",
+          "results": "O site está publicado. O README documenta layout responsivo e suporte à preferência por movimento reduzido; não há benchmark de desempenho publicado."
+        }
       }
     }
   },

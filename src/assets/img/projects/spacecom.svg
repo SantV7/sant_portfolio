@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="background" x1="84" y1="54" x2="1094" y2="656" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18152B"/>
+      <stop offset="1" stop-color="#080D1B"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="569" y1="171" x2="1044" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BC8DFF"/>
+      <stop offset="1" stop-color="#4BC5C8"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#7180A8" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v675H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v675H0z"/>
+  <circle cx="869" cy="339" r="209" stroke="#8690B3" stroke-opacity=".2"/>
+  <ellipse cx="869" cy="339" rx="209" ry="91" transform="rotate(-28 869 339)" stroke="#8690B3" stroke-opacity=".28"/>
+  <ellipse cx="869" cy="339" rx="209" ry="91" transform="rotate(32 869 339)" stroke="#8690B3" stroke-opacity=".2"/>
+  <path d="M743 425 857 355l101 37" stroke="url(#orbit)" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 9"/>
+  <circle cx="743" cy="425" r="18" fill="#171C31" stroke="#BC8DFF" stroke-width="3"/>
+  <circle cx="857" cy="355" r="18" fill="#171C31" stroke="#64D1D1" stroke-width="3"/>
+  <circle cx="958" cy="392" r="18" fill="#171C31" stroke="#E6A75F" stroke-width="3"/>
+  <circle cx="743" cy="425" r="5" fill="#BC8DFF"/>
+  <circle cx="857" cy="355" r="5" fill="#64D1D1"/>
+  <circle cx="958" cy="392" r="5" fill="#E6A75F"/>
+  <path d="M850 327v-18m-9 9h18M736 397v-18m-9 9h18M951 364v-18m-9 9h18" stroke="#E7EAF7" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <rect x="68" y="77" width="38" height="3" rx="1.5" fill="#E6A75F"/>
+  <text x="68" y="123" fill="#F2F1FA" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5">SPACECOM</text>
+  <text x="68" y="190" fill="#F7F6FF" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="1">ENCOUNTER</text>
+  <text x="68" y="246" fill="#F7F6FF" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="1">DETECTION</text>
+  <text x="68" y="298" fill="#B7BDD3" font-family="Arial, sans-serif" font-size="21">Timestamped geolocation analysis</text>
+  <rect x="68" y="351" width="284" height="58" rx="8" fill="#22263B" stroke="#454B68"/>
+  <circle cx="96" cy="380" r="5" fill="#64D1D1"/>
+  <text x="114" y="386" fill="#E4E6F2" font-family="Arial, sans-serif" font-size="17">Spatial grid · Haversine check</text>
+  <rect x="68" y="427" width="192" height="58" rx="8" fill="#22263B" stroke="#454B68"/>
+  <circle cx="96" cy="456" r="5" fill="#E6A75F"/>
+  <text x="114" y="462" fill="#E4E6F2" font-family="Arial, sans-serif" font-size="17">Strictly under 20 m</text>
+  <text x="68" y="588" fill="#858DAA" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">NODE.JS  ·  TYPESCRIPT  ·  STREAMING CLI</text>
+</svg>

@@ -1,63 +1,48 @@
-# 👾 Sant v7 | Portfolio & Personal Lab
+# Sant v7 — Software Engineer Portfolio
 
-> "A interactive, animated and pixel-art inspired personal portfolio serving as an experimental laboratory for modern web development." 🎮🐉
+Personal portfolio presenting my work in software engineering, full-stack development, and UI/UX. Built with React and TypeScript, it combines a pixel-art inspired visual identity with responsive project case studies and three language options: English, Brazilian Portuguese, and Spanish.
 
----
+**Live portfolio:** [sant-portfolio.vercel.app](https://sant-portfolio.vercel.app/)
 
-## 🕹️ `Sobre o Projeto`
+## Featured projects
 
-Link: https://sant-portfolio.vercel.app/
+1. **Spacecom** — TypeScript CLI for streaming location records and detecting classified proximity encounters. Uses a spatial grid to narrow candidates before confirming distances with the Haversine formula. The repository documents 27 Node.js tests; outputs for datasets 1 and 2 match the available official answer keys.
+   [GitHub](https://github.com/SantV7/spacecom-encounter-detection)
+2. **KURIO** — Responsive NFT marketplace prototype with catalog filters, collector accounts, favorites, cart, checkout, and simulated REST and Socket.IO services. It does not connect to a real blockchain or wallet. Its README reports 81 Playwright tests passed, 9 viewport-related skips, and Lighthouse Performance medians of 99/96 on desktop and 75/73 on mobile for the home/detail pages.
+   [Live demo](https://marketplace-de-nfts-azure.vercel.app/) · [GitHub](https://github.com/SantV7/marketplace_de_nfts)
 
-Este repositório guarda um pouco do Vinícius. Mais do que uma vitrine de projetos ou códigos jogados ao vento, esta aplicação funciona como um **laboratório vivo de experiências**, onde testo novas bibliotecas de animação, conceitos de UI/UX, componentes dinâmicos, testes (Jest) e integrações em tempo real.
+## Other projects
 
-Pra mim é mais do que um portfólio, é ACUMULO de conhecimentos ao longo de cada pequena experiência que eu tive no mundo Tech 👾
+| Project | Summary | Links |
+| --- | --- | --- |
+| Financial API | TypeScript REST API for user authentication and financial transactions, backed by PostgreSQL and Prisma with JWT and role-based access controls. | [GitHub](https://github.com/SantV7/financial_api) |
+| Upload Manager | Full-stack document workspace with file uploads, access controls, persistent document data, and comments. | [Live demo](https://upload-maneger.vercel.app/) · [GitHub](https://github.com/SantV7/upload_manager) |
+| Data Analytics Dashboard | React dashboard bringing together weather conditions and currency rates from external APIs. | [Live demo](https://dashboard-coins.vercel.app/) · [GitHub](https://github.com/SantV7/dashboard-coins) |
+| Pizzeria Landing Page | Responsive restaurant landing page with promotions, menu choices, and reduced-motion-aware animations. | [Live demo](https://pizzaria-zeta-six.vercel.app/) · [GitHub](https://github.com/SantV7/pizzaria) |
 
-O projeto foi construído do zero por mim, unindo o gosto de **Pixel Art** com uma **estética tecnológica, futurista e cyberpunk**, oferecendo uma navegação fluida, interativa e cheia de personalidade. 👑☕
+## Technology
 
----
+- **Application:** React, TypeScript, Vite
+- **Styling and motion:** CSS Modules, GSAP, ScrollTrigger, Anime.js, Lenis
+- **Internationalization:** i18next and react-i18next
+- **Icons:** Lucide React and React Icons
 
-## ☕ `Sobre Mim`
+## Run locally
 
-- **Nome:** Vinícius dos Santos Oliveira 🐉
-- **Idade:** 19
-- **Localização:** Brasília - DF, Brasil 📍
-- **Formação:** Graduando em Análise e Desenvolvimento de Sistemas (Universidade Católica de Brasília - UCB) 02/2026 á 06/2028 🎓
-- **Conhecimentos apresentados:** Software Engineering, Front-End Development & UI/UX Design
+Requires Node.js and npm.
 
-Sou movido pelo desafio de transformar conceitos complexos e ideias visuais em interfaces funcionais, performáticas e intuitivas, unindo código limpo com experiências visuais marcantes.
+```bash
+npm ci
+npm run dev
+```
 
----
+## Available scripts
 
-## 🛠️ `Tech Stack & Ferramentas`
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Starts the Vite development server. |
+| `npm run build` | Runs the TypeScript project build and creates the production bundle. |
+| `npm run preview` | Serves the production build locally. |
+| `npm run lint` | Runs ESLint across the project. |
 
-### 🎨 Front-End & Estilização
-- **React** (Componentização limpa e modular)
-- **TypeScript** (Tipagem estática e segurança)
-- **CSS Modules / SCSS / Tailwind CSS** (Estilização isolada e responsiva)
-
-### 🎬 Animações & Interatividade
-- **GSAP (GreenSock)** & **ScrollTrigger** (Animações complexas de scroll e micro-interações)
-- **Lenis Scroll** (Smooth scroll ultra fluido)
-- **Anime.js** (Efeitos visuais e transições de elementos)
-
-### 🔌 APIs & Consumo de Dados
-- **GitHub REST API** (Integração em tempo real para exibição automática de repositórios, commits e métricas do perfil)
-
-### 📐 Design & Prototipagem
-- **Figma** (Prototipagem de alta fidelidade, design system, UI/UX design e assets pixel-art)
-
----
-
-## 🎮 `Principais temas`
-
-- **Laboratório Experimental:** Componentes criados para testar animações complexas, manipulação de DOM e performance.
-- **Dynamic GitHub Feed:** Consumo da API do GitHub para trazer dados atualizados de repositórios e atividade.
-- **Navegação Imersiva:** Scroll suave com Lenis alinhado a gatilhos visuais via GSAP.
-- **Interface Pixel-Art & HUD:** Estética inspirada em retrogames e interfaces cyberpunk (com estatísticas no estilo card de jogador).
-- **Design Responsivo:** Adaptado para todos os tamanhos de tela com foco em Mobile-First Workflow.
-- 
----
-
-<p align="center">
-   🕹️ (`Created with 💜 and ☕ by <b>Vinícius dos Santos (Sant)</b> • 2026`)
-</p>
+The portfolio repository does not currently define a test script.

@@ -12,10 +12,10 @@
     "greeting": "HI THERE!",
     "title_welcome": "Welcome to my",
     "title_portfolio": "Portfolio",
-    "description": "<0>Software Engineer</0> <1>&</1> <2>Software Developer</2> building RESTful APIs, <3>modern</3> applications, and intuitive interfaces to deliver clean, scalable, and <4>impactful</4> solutions and digital products.",
+    "description": "<0>Software Engineer</0> building RESTful APIs and <1>modern</1> applications with intuitive interfaces, focused on clean, scalable software and meaningful digital products.",
     "created_in": "Created in 2026.",
     "scroll_down": "Scroll Down",
-    "tooltip": "Scroll down to learn more about this Full-Stack Software Engineer."
+    "tooltip": "Scroll down to learn more about this full-stack Software Engineer."
   },
   "record_system": {
     "title": "PERSONAL RECORD SYSTEM",
@@ -39,24 +39,24 @@
     "values": {
       "profession": "Software Engineer",
       "stack": "Full-Stack",
-      "specializations": "Software Engineer and UI/UX Design"
+      "specializations": "Software Engineering and UI/UX Design"
     }
   },
   "about": {
     "title": "ABOUT ME",
     "hello_world": "Hello, World!",
     "notebook_alt": "Notebook",
-    "description": "Software Engineer Focused on Full-Stack with React, TypeScript, and Node.js. Experienced in building scalable RESTful APIs, implementing robust data validation, and handling backend error management. Skilled in PostgreSQL, ORMs (Prisma), database design, and creating responsive Front-end interfaces aligned with UI/UX best practices from Figma. Focused on clean code, performance, and structured web applications."
+    "description": "Software Engineer focused on full-stack development with React, TypeScript, and Node.js. Experienced in building scalable RESTful APIs, implementing robust data validation, and handling backend errors. Skilled in PostgreSQL, Prisma ORM, database design, and responsive front-end interfaces informed by UI/UX best practices. Focused on clean code, performance, and well-structured web applications."
   },
   "contact": {
     "title": "CONTACT",
-    "last_portfolio": "Last Portfolio",
+    "last_portfolio": "Previous Portfolio",
     "links": "Links",
     "location": "Brasília - DF, Brazil",
     "fallback_location": "Santa Maria - DF",
-    "find_me": "Find Me On Professional Networks",
+    "find_me": "Find me on professional networks",
     "click": "Click",
-    "share_portfolio": "Share this portfolio via this link.",
+    "share_portfolio": "Share this portfolio using this link.",
     "followers": "Followers",
     "following": "Following",
     "repositories": "Repositories",
@@ -67,7 +67,7 @@
     "title": "EDUCATION",
     "degree": "Associate Degree in Systems Analysis and Development",
     "university": "Universidade Católica de Brasília",
-    "graduation": "Expected graduation: 06/2028"
+    "graduation": "Expected graduation: June 2028"
   },
   "skills": {
     "ux_ui_title": "UX/UI SKILLS",
@@ -81,20 +81,30 @@
   "projects": {
     "badge_responsive": "Responsive Design",
     "badge_functional": "Functional",
-    "title": "My projects in 2026",
-    "description": "Developing scalable Full-stack web applications by connecting responsive React interfaces with robust Node.js backend services. Focused on clean architecture, secure RESTful APIs, data validation, and databases to deliver high-performance user experiences.",
+    "title": "Selected Projects",
+    "description": "A selection of software projects showcasing responsive interfaces, API design, data processing, and practical full-stack engineering.",
     "design": "Design",
     "read_more": "Read more",
     "close": "Close",
-    "view": "View",
+    "featured": "Featured Project",
+    "github": "GitHub",
+    "live_demo": "Live demo",
+    "case_study": {
+      "project_overview": "Project Overview",
+      "technical_challenges": "Technical Challenges",
+      "architecture": "Architecture & Implementation",
+      "key_features": "Key Features",
+      "technologies": "Technologies",
+      "results": "Results & Performance"
+    },
     "show_more": "Show more projects",
     "show_less": "Show fewer projects",
     "focus": {
-      "title": "Project Development Focus",
+      "title": "Engineering Focus",
       "ui_ux": "UI/UX",
       "design_student": "Design Student",
       "clean_code": "Clean Code and Semantics",
-      "frontend": "Front-End Development",
+      "frontend": "Front-end Development",
       "responsive": "Responsive Design",
       "fluid_animations": "Fluid animations",
       "performance": "Performance",
@@ -104,49 +114,83 @@
       "best_practices": "Best practices"
     },
     "items": {
-      "upload_manager": {
-        "name": "Upload Manager (Full-Stack)",
-        "description": "Full-stack document and archive management application built with React, TypeScript, Node.js, and PostgreSQL. Features secure file uploads, comment integration, and RESTful API communication."
+      "spacecom": {
+        "name": "Spacecom",
+        "description": "A TypeScript CLI that streams timestamped location records, detects three types of proximity encounters, and writes deduplicated JSON results.",
+        "case_study": {
+          "overview": "A command-line tool that identifies qualifying encounters between monitored people from timestamped, semicolon-delimited location records.",
+          "challenges": "Apply the strict under-20-meter distance rule, classify faction and protective-order cases correctly, and avoid duplicate pairs while processing ordered timestamps.",
+          "architecture": "Node.js reads the input incrementally; a parser validates each record; a 3D spatial grid narrows candidate pairs before the Haversine calculation confirms distance.",
+          "features": "Streaming file processing, coordinate and timestamp validation, generic/faction/protective encounter classification, and JSON output.",
+          "results": "The repository documents 27 native Node.js tests and 118 encounters across seven outputs. Outputs for datasets 1 and 2 match the available official answer keys; no runtime benchmark is published."
+        }
+      },
+      "kurio": {
+        "name": "KURIO",
+        "description": "An NFT marketplace demo with persistent catalog filters, collector accounts, favorites, a cart, and checkout. REST and Socket.IO interactions use browser-side mocks; it does not connect to a real blockchain or wallet.",
+        "case_study": {
+          "overview": "A responsive NFT marketplace prototype covering discovery, collector accounts, favorites, cart management, checkout, and order receipts.",
+          "challenges": "Keep catalog state synchronized with URL history, handle stale or repeated real-time events, reconcile price and stock changes, and recover safely from checkout failures and timeouts.",
+          "architecture": "A React and TypeScript single-page app uses TanStack Router and Query with Axios. MSW simulates HTTP and Socket.IO services in the browser; Tailwind CSS and shadcn/ui provide the interface.",
+          "features": "Search and combined filters, product details, account and wallet management, visitor/authenticated carts, coupon quotes, simulated checkout, receipts, and real-time price/stock scenarios.",
+          "results": "The project README reports 81 Playwright tests passed, 9 viewport-related skips, and no failures in 4.2 minutes. Median Lighthouse Performance scores were 99/96 on desktop and 75/73 on mobile (home/detail); mobile is below the documented 90 target."
+        }
       },
       "financial_api": {
-        "name": "Financial API (Backend)",
-        "description": "RESTful API built with TypeScript, Node.js, Express, and PostgreSQL using Prisma ORM. Implements Clean Architecture, JWT authentication, RBAC, bcrypt hashing, and atomic transaction handling."
+        "name": "Financial API",
+        "description": "A TypeScript REST API for user authentication and financial transactions, backed by PostgreSQL and Prisma with layered JWT and role-based access controls.",
+        "case_study": {
+          "overview": "A backend service for account management, authentication, and protected financial transaction workflows.",
+          "challenges": "Enforce access rules across private routes while separating input validation, authentication, authorization, and HTTP response handling.",
+          "architecture": "An Express and TypeScript API separates controllers, routes, and middleware, with PostgreSQL persistence through Prisma and isolated JWT/bcrypt utilities.",
+          "features": "User registration and login, protected profile operations, transaction creation and listing, and consolidated transaction history.",
+          "results": "The repository documents nine REST endpoints. No performance benchmark or test-total metric is published."
+        }
       },
-      "pizzeria": {
-        "name": "Landing Page - Pizzeria (Frontend)",
-        "description": "High-performance interactive landing page built with React and GSAP animations. Focuses on smooth micro-interactions, media optimization, and intuitive UI/UX for seamless menu navigation."
-      },
-      "fintech": {
-        "name": "Fintech Bank MO (Frontend)",
-        "description": "Financial SPA built with React and TypeScript for tracking invoices and financial statements. Features strict type safety, state management, dynamic calculation logic, and responsive UI design."
+      "upload_manager": {
+        "name": "Upload Manager",
+        "description": "A full-stack document workspace for uploading and organizing files, with access controls and real-time comments across a React client and PostgreSQL-backed API.",
+        "case_study": {
+          "overview": "A document management app that lets users upload files, browse a shared library, download documents, and discuss individual records.",
+          "challenges": "Coordinate file handling and metadata persistence across the client and API while validating requests and protecting document access.",
+          "architecture": "A React and TypeScript frontend communicates with a Node.js/Express API; PostgreSQL and Prisma persist document and comment data, with Multer handling uploads.",
+          "features": "Document upload, library listing, download and management actions, and per-document comments.",
+          "results": "The deployed application is available for review. The repository description documents validation, middleware, and real-time comments; no performance benchmark is published."
+        }
       },
       "dashboard": {
-        "name": "Data analysis dashboard (Frontend)",
-        "description": "Real-time financial and weather dashboard integrating multiple REST APIs. Features asynchronous data fetching, currency conversion tools, local time zone monitoring, and robust error handling."
+        "name": "Data Analytics Dashboard",
+        "description": "A React dashboard that brings together weather conditions and currency rates, including weather humidity and exchange-rate history from external APIs.",
+        "case_study": {
+          "overview": "A data dashboard for checking weather conditions in selected capitals and exploring currency values against the US dollar.",
+          "challenges": "Present data from separate third-party services in a consistent dashboard and communicate changing conditions and exchange-rate history clearly.",
+          "architecture": "A React application built with Vite consumes weather and currency APIs and organizes the results into dashboard panels with GSAP animations.",
+          "features": "Weather readings including humidity, currency conversions and historical rate information, with animated dashboard panels.",
+          "results": "The live dashboard and source repository are available. No test totals or performance benchmarks are published."
+        }
       },
-      "game": {
-        "name": "Game Reveal (Frontend)",
-        "description": "Interactive word-guessing web game designed to demonstrate React state logic, complex conditional rendering, dynamic user input handling, and clean component architecture."
-      },
-      "goals": {
-        "name": "YourGoals (Frontend)",
-        "description": "Task and habit management tool with complete CRUD functionality, built using React and TypeScript. Features browser localStorage persistence and custom theme toggling."
-      },
-      "profile_api": {
-        "name": "Profile API (Backend)",
-        "description": "Node.js and TypeScript backend service managing users, profiles, and post publications. Integrates PostgreSQL with Prisma ORM, featuring JWT authentication and role-based access control."
+      "pizzeria": {
+        "name": "Pizzeria Landing Page",
+        "description": "A responsive restaurant landing page with mobile-friendly anchor navigation, promotions, and pizza customization options.",
+        "case_study": {
+          "overview": "A customer-facing landing page for a pizzeria, presenting its service, promotions, and menu choices.",
+          "challenges": "Keep navigation and menu exploration clear across desktop and mobile layouts while respecting reduced-motion preferences.",
+          "architecture": "A React 19 single-page site built with Vite, CSS, and React Icons, with page sections connected through anchor navigation.",
+          "features": "Promotional content, traditional and specialty flavors, crust choices, responsive navigation, and reduced-motion-aware entrance animations.",
+          "results": "The site is deployed publicly. Its README documents responsive layouts and reduced-motion support; no performance benchmark is published."
+        }
       }
     }
   },
   "formation": {
-    "title": "My Formation",
+    "title": "My Education",
     "degree": "Systems Analysis and Development",
-    "about_course": "About my course",
-    "description": "It is a higher education degree focused on training practical and agile professionals for the technology market. The core purpose of the program is to teach how to design, develop, analyze, test, and implement information systems and applications for various industries. Unlike more theoretical majors, ADS is highly tailored to actual corporate needs, covering everything from programming logic and databases to software engineering and information security, allowing for a fast-paced entry into the tech workforce."
+    "about_course": "About my degree program",
+    "description": "Systems Analysis and Development is a higher-education program focused on preparing practical, adaptable professionals for the technology industry. It covers the design, development, analysis, testing, and implementation of information systems, from programming fundamentals and databases to software engineering and information security, with a curriculum grounded in industry needs."
   },
   "github": {
-    "title": "My GitHub data",
-    "description": "Here is information from my GitHub, such as streaks, activity frequency, and commits.",
+    "title": "GitHub Activity",
+    "description": "A snapshot of my GitHub activity, including contribution streaks, activity frequency, and commits.",
     "profile": "My Profile:",
     "contributions_alt": "GitHub contributions calendar",
     "streak_alt": "GitHub contribution streak"

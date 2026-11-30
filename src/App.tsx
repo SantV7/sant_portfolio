@@ -19,16 +19,33 @@ import { Trans } from 'react-i18next';
 gsap.registerPlugin(ScrollTrigger);
 
 function App() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [isPageNotFound, setIsPageNotFound] = useState<boolean>(false)
   const [showMenu, setShowMenu] = useState<boolean>(false)
   const [isHovered, setIsHovered] = useState<boolean>(false);
+  const language = i18n.resolvedLanguage
 
   useEffect(() => {
     if (window.location.pathname !== '/') {
       setIsPageNotFound(true)
     }
   }, [])
+
+  useEffect(() => {
+    const scrambleAnimation = animate('.scramble-target', {
+      innerHTML: scrambleText({
+        chars: 'uppercase',
+        from: 'left',
+      }),
+      duration: 4000,
+      delay: 1050,
+      easing: 'linear',
+    })
+
+    return () => {
+      scrambleAnimation.cancel()
+    }
+  }, [language])
 
   useEffect(() => {
     const lenis = new Lenis({
@@ -102,16 +119,6 @@ function App() {
     })
 
 
-animate('.scramble-target', {
-  innerHTML: scrambleText({
-    chars: 'uppercase',    
-    from: 'left',     
-  }),
-  duration: 4000,     
-  delay: 1050,
-  easing: 'linear', 
-});
-    
     return () => {
       cancelAnimationFrame(rafId);
       lenis.destroy();
@@ -141,6 +148,7 @@ animate('.scramble-target', {
 
               <p className='welcome_apresentation' id='max_msg_ap'> 
                 <Trans
+                  key={language}
                   i18nKey="welcome.description"
                   components={[
                     <span className="portfolio scramble-target" />,

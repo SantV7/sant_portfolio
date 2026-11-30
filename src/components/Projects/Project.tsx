@@ -1,29 +1,39 @@
 import { useEffect, useState, useRef, useMemo } from "react"
-import dashboardProject from '../../assets/img/projects/dashboard_first.png'
-import fintechBank from '../../assets/img/projects/fintech_bank.png'
 import Card from "./Card/Card";
-import pc_project from '../../assets/img/projects/pc_project.jpeg'
+import pcProject from '../../assets/img/projects/pc_project.jpeg'
 import styles from './Project.module.css'
 import { gsap } from 'gsap';
-import gameReveal from '../../assets/img/projects/gameReveal.png'
-import uploadImg from '../../assets/img/projects/upload_picture.png'
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import AboutProjects from "./AboutProjects/AboutProjects";
-import pizzaProject from '../../assets/img/projects/pizzaria.png'
-import goalImg from '../../assets/img/projects/goal_img.png'
-import financialImg from '../../assets/img/projects/financial_api.jpg'
-import profileImg from '../../assets/img/projects/profile_api.jpg'
+import dashboardImage from '../../assets/img/projects/dashboard_first.png'
+import financialApiImage from '../../assets/img/projects/financial_api.jpg'
+import kurioImage from '../../assets/img/projects/kurio.png'
+import pizzeriaImage from '../../assets/img/projects/pizzaria.png'
+import spacecomImage from '../../assets/img/projects/spacecom.svg'
+import uploadManagerImage from '../../assets/img/projects/upload_picture.png'
 import { useTranslation } from 'react-i18next'
 
 
 gsap.registerPlugin(ScrollTrigger);
 
-interface ProjectsProps {
+interface ProjectCaseStudy {
+    overview: string;
+    challenges: string;
+    architecture: string;
+    features: string;
+    results: string;
+}
+
+interface ProjectProps {
     id: number;
-    imgProject: string;
-    nameProject: string;
-    descProject: string;
-    urlProject: string
+    image: string;
+    name: string;
+    description: string;
+    technologies: string[];
+    caseStudy: ProjectCaseStudy;
+    featured?: boolean;
+    githubUrl?: string;
+    liveDemoUrl?: string;
 }
 
 const Project = () => {
@@ -36,64 +46,104 @@ const Project = () => {
     const paragraphRef = useRef<HTMLParagraphElement>(null);
     const imgCardRef = useRef<HTMLImageElement>(null);
 
-const myProjects = useMemo<ProjectsProps[]>(() => [
-{
-        id: 1,
-        imgProject: uploadImg, 
-        nameProject: t('projects.items.upload_manager.name'),
-        descProject: t('projects.items.upload_manager.description'),
-        urlProject: 'https://upload-maneger.vercel.app/'        
-    },
-    {
-        id: 2,
-        imgProject: financialImg, 
-        nameProject: t('projects.items.financial_api.name'),
-        descProject: t('projects.items.financial_api.description'),
-        urlProject: 'https://github.com/SantV7/financial-api'     
-    },
-    {
-        id: 3, 
-        imgProject: pizzaProject,
-        nameProject: t('projects.items.pizzeria.name'),
-        descProject: t('projects.items.pizzeria.description'),
-        urlProject: 'https://pizzaria-zeta-six.vercel.app/'
-    },
-    {
-        id: 4, 
-        imgProject: fintechBank,
-        nameProject: t('projects.items.fintech.name'),
-        descProject: t('projects.items.fintech.description'),
-        urlProject: 'https://invoice-manager-mobile-vy.vercel.app/'
-    },
-    {
-        id: 5, 
-        imgProject: dashboardProject,
-        nameProject: t('projects.items.dashboard.name'),
-        descProject: t('projects.items.dashboard.description'),
-        urlProject: 'https://dashboard-coins.vercel.app/'
-    },
-    {
-        id: 6, 
-        imgProject: gameReveal,
-        nameProject: t('projects.items.game.name'),
-        descProject: t('projects.items.game.description'),
-        urlProject: 'https://game-reveal.vercel.app/'
-    },
-    {
-        id: 7,
-        imgProject: goalImg,
-        nameProject: t('projects.items.goals.name'),
-        descProject: t('projects.items.goals.description'),
-        urlProject: 'https://sant-goal-manager.vercel.app/'        
-    },
-    {
-        id: 8,
-        imgProject: profileImg, 
-        nameProject: t('projects.items.profile_api.name'),
-        descProject: t('projects.items.profile_api.description'),
-        urlProject: 'https://github.com/SantV7/instagram-api'        
-    }
-], [t]);
+    const myProjects = useMemo<ProjectProps[]>(() => [
+        {
+            id: 1,
+            image: spacecomImage,
+            name: t('projects.items.spacecom.name'),
+            description: t('projects.items.spacecom.description'),
+            technologies: ['TypeScript', 'Node.js', 'node:test', 'Spatial grid', 'Haversine'],
+            caseStudy: {
+                overview: t('projects.items.spacecom.case_study.overview'),
+                challenges: t('projects.items.spacecom.case_study.challenges'),
+                architecture: t('projects.items.spacecom.case_study.architecture'),
+                features: t('projects.items.spacecom.case_study.features'),
+                results: t('projects.items.spacecom.case_study.results')
+            },
+            featured: true,
+            githubUrl: 'https://github.com/SantV7/spacecom-encounter-detection'
+        },
+        {
+            id: 2,
+            image: kurioImage,
+            name: t('projects.items.kurio.name'),
+            description: t('projects.items.kurio.description'),
+            technologies: ['React', 'TypeScript', 'TanStack Router', 'TanStack Query', 'Axios', 'MSW', 'Socket.IO', 'Tailwind CSS', 'shadcn/ui', 'Playwright'],
+            caseStudy: {
+                overview: t('projects.items.kurio.case_study.overview'),
+                challenges: t('projects.items.kurio.case_study.challenges'),
+                architecture: t('projects.items.kurio.case_study.architecture'),
+                features: t('projects.items.kurio.case_study.features'),
+                results: t('projects.items.kurio.case_study.results')
+            },
+            featured: true,
+            githubUrl: 'https://github.com/SantV7/marketplace_de_nfts',
+            liveDemoUrl: 'https://marketplace-de-nfts-azure.vercel.app/'
+        },
+        {
+            id: 3,
+            image: financialApiImage,
+            name: t('projects.items.financial_api.name'),
+            description: t('projects.items.financial_api.description'),
+            technologies: ['TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'JWT', 'RBAC', 'bcrypt'],
+            caseStudy: {
+                overview: t('projects.items.financial_api.case_study.overview'),
+                challenges: t('projects.items.financial_api.case_study.challenges'),
+                architecture: t('projects.items.financial_api.case_study.architecture'),
+                features: t('projects.items.financial_api.case_study.features'),
+                results: t('projects.items.financial_api.case_study.results')
+            },
+            githubUrl: 'https://github.com/SantV7/financial_api'
+        },
+        {
+            id: 4,
+            image: uploadManagerImage,
+            name: t('projects.items.upload_manager.name'),
+            description: t('projects.items.upload_manager.description'),
+            technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Multer'],
+            caseStudy: {
+                overview: t('projects.items.upload_manager.case_study.overview'),
+                challenges: t('projects.items.upload_manager.case_study.challenges'),
+                architecture: t('projects.items.upload_manager.case_study.architecture'),
+                features: t('projects.items.upload_manager.case_study.features'),
+                results: t('projects.items.upload_manager.case_study.results')
+            },
+            githubUrl: 'https://github.com/SantV7/upload_manager',
+            liveDemoUrl: 'https://upload-maneger.vercel.app/'
+        },
+        {
+            id: 5,
+            image: dashboardImage,
+            name: t('projects.items.dashboard.name'),
+            description: t('projects.items.dashboard.description'),
+            technologies: ['React', 'JavaScript', 'GSAP', 'REST APIs'],
+            caseStudy: {
+                overview: t('projects.items.dashboard.case_study.overview'),
+                challenges: t('projects.items.dashboard.case_study.challenges'),
+                architecture: t('projects.items.dashboard.case_study.architecture'),
+                features: t('projects.items.dashboard.case_study.features'),
+                results: t('projects.items.dashboard.case_study.results')
+            },
+            githubUrl: 'https://github.com/SantV7/dashboard-coins',
+            liveDemoUrl: 'https://dashboard-coins.vercel.app/'
+        },
+        {
+            id: 6,
+            image: pizzeriaImage,
+            name: t('projects.items.pizzeria.name'),
+            description: t('projects.items.pizzeria.description'),
+            technologies: ['React', 'Vite', 'CSS', 'React Icons'],
+            caseStudy: {
+                overview: t('projects.items.pizzeria.case_study.overview'),
+                challenges: t('projects.items.pizzeria.case_study.challenges'),
+                architecture: t('projects.items.pizzeria.case_study.architecture'),
+                features: t('projects.items.pizzeria.case_study.features'),
+                results: t('projects.items.pizzeria.case_study.results')
+            },
+            githubUrl: 'https://github.com/SantV7/pizzaria',
+            liveDemoUrl: 'https://pizzaria-zeta-six.vercel.app/'
+        }
+    ], [t]);
 
     const [data, SetData] = useState<string>('') ;
 
@@ -207,7 +257,7 @@ const myProjects = useMemo<ProjectsProps[]>(() => [
                 </div>
               </div>
               <div ref={imgCardRef} className={styles.img_older_pc}>
-                <img src={pc_project} alt="old pc" />
+                <img src={pcProject} alt="old pc" />
               </div>
             </div>
           </div>
@@ -218,10 +268,14 @@ const myProjects = useMemo<ProjectsProps[]>(() => [
               <Card
                  key={itemP.id}
                  id={itemP.id}
-                 imgP={itemP.imgProject}
-                 nameP={itemP.nameProject}
-                 descP={itemP.descProject}
-                 urlP={itemP.urlProject}
+                 imgP={itemP.image}
+                 nameP={itemP.name}
+                 descP={itemP.description}
+                 technologies={itemP.technologies}
+                 caseStudy={itemP.caseStudy}
+                 featured={itemP.featured ?? false}
+                 githubUrl={itemP.githubUrl}
+                 liveDemoUrl={itemP.liveDemoUrl}
               />
             ))}
         </div>
